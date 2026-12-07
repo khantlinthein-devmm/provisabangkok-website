@@ -16,7 +16,12 @@ export default async function Page(props: PageProps<"/[lang]/90-day-report-calcu
   const dict = await getDictionary(lang);
   return (
     <ToolPage lang={lang} dict={dict} tool="report">
-      <NinetyDay t={dict.tools.report} dateLocale={localeInfo[lang].dateLocale} helpHref={localePath(lang, "/book-consultation/")} />
+      <NinetyDay
+        t={dict.tools.report}
+        common={{ chatLine: dict.common.chatLine, whatsapp: dict.common.whatsapp }}
+        dateLocale={localeInfo[lang].dateLocale}
+        helpHref={localePath(lang, "/book-consultation/")}
+      />
     </ToolPage>
   );
 }

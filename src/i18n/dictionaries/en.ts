@@ -1,9 +1,9 @@
 // English source dictionary. Every other language copies this exact shape (see type Dict).
 const en = {
   meta: {
-    title: "Pro Visa Bangkok | Thailand Visa Agency & Work Permit Services",
+    title: "Pro Visa Bangkok | Thailand Visa Agency & Visa Agent in Bangkok",
     description:
-      "Trusted Thailand visa agency in Bangkok. Expert assistance for ED visa, Retirement visa, Non-B work permit, LTR visa and 90-day report. Free consultation.",
+      "Trusted Thailand visa agent & agency in Bangkok. Business visa consultant, work permit agency, Retirement, DTV, ED & LTR visas. Fast 15-min reply, free consultation.",
   },
   nav: {
     visas: "Visas",
@@ -43,7 +43,7 @@ const en = {
     titleEm: "trusted",
     titleB: " visa consultant in Thailand.",
     intro:
-      "Straightforward, simplified visa assistance from an experienced team. Registered agents for the Thailand Privilege Card, specialising in LTR, retirement and other long-stay visas.",
+      "Straightforward visa services from a trusted Bangkok visa agency. Registered Thailand Privilege agents and business visa consultants for Work Permits, LTR, Retirement, DTV, and ED visas.",
     stats: ["Years of experience", "Satisfied clients", "Countries"],
     heroAlt: "Welcome to Pro Visa Bangkok",
     servicesEyebrow: "Our services",

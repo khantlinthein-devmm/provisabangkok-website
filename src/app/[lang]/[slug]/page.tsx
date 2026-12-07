@@ -8,7 +8,7 @@ import GoldFrame from "@/components/GoldFrame";
 import JsonLd from "@/components/JsonLd";
 import { formatDate, getDictionary, localePath, locales, type Dict, type Locale } from "@/i18n";
 import { getAllPosts, getPost, getVisaContent } from "@/lib/content";
-import { alternates } from "@/lib/seo";
+import { alternates, visaSeoMeta } from "@/lib/seo";
 import { articleSchema, breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
 import { getVisas, isVisaSlug, visaImages, visaSlugs, type LocalVisa } from "@/lib/visas";
@@ -27,9 +27,10 @@ export async function generateMetadata(props: PageProps<"/[lang]/[slug]">): Prom
   const dict = await getDictionary(lang);
   if (isVisaSlug(slug)) {
     const v = dict.visas[slug];
+    const seo = visaSeoMeta(lang as Locale, slug, v.title, v.short);
     return {
-      title: v.title,
-      description: v.short,
+      title: seo.title,
+      description: seo.description,
       openGraph: { images: [visaImages[slug]] },
       alternates: alternates(lang as Locale, `/${slug}/`),
     };
@@ -247,6 +248,35 @@ function PostPage({ lang, dict, post }: { lang: Locale; dict: Dict; post: NonNul
             </div>
           )}
           <div className="prose-content" dangerouslySetInnerHTML={{ __html: html }} />
+          <div lang={lang} className="mt-12 rounded border border-gold/60 bg-paper-2 p-6 md:p-8">
+            <p className="label text-accent">{dict.contact.eyebrow}</p>
+            <h2 className="h-display mt-2 text-2xl md:text-3xl">{dict.contact.postHeading}</h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted">{dict.contact.intro}</p>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              <Link href={p("/book-consultation/")} className="btn">
+                {dict.common.bookFree} <Arrow />
+              </Link>
+              <a
+                href={site.line}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded bg-[#06c755] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
+              >
+                {dict.common.chatLine}
+              </a>
+              <a
+                href={site.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded bg-[#25d366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#20bd5a]"
+              >
+                {dict.common.whatsapp}
+              </a>
+              <a href={`tel:${site.phoneIntl}`} className="btn-ghost tabular-nums">
+                {site.phone}
+              </a>
+            </div>
+          </div>
         </div>
       </article>
 

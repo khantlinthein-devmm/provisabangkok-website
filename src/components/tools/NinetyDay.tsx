@@ -1,7 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { trackEvent } from "@/components/Analytics";
 import type { Dict } from "@/i18n/dictionaries/en";
+import { site } from "@/lib/site";
 
 const DAY = 86_400_000;
 
@@ -24,7 +26,17 @@ export function reportDates(arrival: number, count: number) {
   return out;
 }
 
-export default function NinetyDay({ t, dateLocale, helpHref }: { t: Dict["tools"]["report"]; dateLocale: string; helpHref: string }) {
+export default function NinetyDay({
+  t,
+  common,
+  dateLocale,
+  helpHref,
+}: {
+  t: Dict["tools"]["report"];
+  common: Pick<Dict["common"], "chatLine" | "whatsapp">;
+  dateLocale: string;
+  helpHref: string;
+}) {
   const [arrival, setArrival] = useState("");
   const [count, setCount] = useState(4);
   const fmt = useMemo(
@@ -115,9 +127,29 @@ export default function NinetyDay({ t, dateLocale, helpHref }: { t: Dict["tools"
                 );
               })}
             </ol>
-            <button type="button" onClick={downloadIcs} className="btn mt-8">
-              {t.addCalendar}
-            </button>
+            <div className="mt-8 flex flex-wrap items-center gap-3">
+              <button type="button" onClick={downloadIcs} className="btn">
+                {t.addCalendar}
+              </button>
+              <a
+                href={site.line}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent("click_line", "90_day_calculator_result", "LINE")}
+                className="inline-flex items-center justify-center rounded bg-[#06c755] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#05b34c]"
+              >
+                {common.chatLine}
+              </a>
+              <a
+                href={site.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackEvent("click_whatsapp", "90_day_calculator_result", "WhatsApp")}
+                className="inline-flex items-center justify-center rounded bg-[#25d366] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#20bd5a]"
+              >
+                {common.whatsapp}
+              </a>
+            </div>
           </>
         )}
       </div>
@@ -134,6 +166,26 @@ export default function NinetyDay({ t, dateLocale, helpHref }: { t: Dict["tools"
             ))}
           </ul>
           <a href={helpHref} className="btn mt-6 w-full justify-center">{t.helpCta}</a>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <a
+              href={site.line}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent("click_line", "90_day_calculator_aside", "LINE")}
+              className="flex min-h-10 items-center justify-center rounded bg-[#06c755] text-xs font-semibold text-white transition hover:bg-[#05b34c]"
+            >
+              LINE
+            </a>
+            <a
+              href={site.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackEvent("click_whatsapp", "90_day_calculator_aside", "WhatsApp")}
+              className="flex min-h-10 items-center justify-center rounded bg-[#25d366] text-xs font-semibold text-white transition hover:bg-[#20bd5a]"
+            >
+              WhatsApp
+            </a>
+          </div>
         </div>
       </aside>
     </div>
