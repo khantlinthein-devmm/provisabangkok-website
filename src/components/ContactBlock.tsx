@@ -4,16 +4,17 @@ import { visaSlugs } from "@/lib/visas";
 import CollapsibleForm from "./CollapsibleForm";
 import ContactForm from "./ContactForm";
 import Ornament from "./Ornament";
+import TrackedAnchor from "./TrackedAnchor";
 
 // Dark closing section used at the bottom of most pages.
 export default function ContactBlock({ dict, heading, intro }: { dict: Dict; heading?: string; intro?: string }) {
   const c = dict.contact;
   const rows: [string, React.ReactNode][] = [
-    [c.email, <a key="e" href={`mailto:${site.email}`} className="break-all hover:text-gold-light">{site.email}</a>],
-    [c.line, <a key="l" href={site.line} target="_blank" rel="noopener noreferrer" className="hover:text-gold-light">{c.lineCta}</a>],
-    [c.whatsapp, <a key="w" href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="hover:text-gold-light">{c.whatsappCta}</a>],
+    [c.email, <TrackedAnchor key="e" href={`mailto:${site.email}`} action="click_email" category="contact_block" label={site.email} className="break-all hover:text-gold-light">{site.email}</TrackedAnchor>],
+    [c.line, <TrackedAnchor key="l" href={site.line} target="_blank" rel="noopener noreferrer" action="click_line" category="contact_block" label="LINE" className="hover:text-gold-light">{c.lineCta}</TrackedAnchor>],
+    [c.whatsapp, <TrackedAnchor key="w" href={site.whatsapp} target="_blank" rel="noopener noreferrer" action="click_whatsapp" category="contact_block" label="WhatsApp" className="hover:text-gold-light">{c.whatsappCta}</TrackedAnchor>],
     [c.office, `${site.address.line1}, ${site.address.line2}`],
-    [c.facebook, <a key="f" href={site.facebook} target="_blank" rel="noopener noreferrer" className="hover:text-gold-light">{c.facebookCta}</a>],
+    [c.facebook, <TrackedAnchor key="f" href={site.facebook} target="_blank" rel="noopener noreferrer" action="click_facebook" category="contact_block" label="Facebook" className="hover:text-gold-light">{c.facebookCta}</TrackedAnchor>],
   ];
   return (
     <section className="bg-deep text-paper">
@@ -23,16 +24,16 @@ export default function ContactBlock({ dict, heading, intro }: { dict: Dict; hea
           <Ornament className="mt-4 max-w-24" />
           <h2 className="h-display mt-6 text-3xl leading-tight md:text-5xl">{heading ?? c.heading}</h2>
           <p className="mt-6 text-paper/70">{intro ?? c.intro}</p>
-          <a href={`tel:${site.phoneIntl}`} className="text-metal mt-8 inline-block font-serif text-4xl lining-nums tabular-nums md:mt-10 md:text-5xl">
+          <TrackedAnchor href={`tel:${site.phoneIntl}`} action="click_call" category="contact_block" label={site.phoneIntl} className="text-metal mt-8 inline-block font-serif text-4xl lining-nums tabular-nums md:mt-10 md:text-5xl">
             {site.phone}
-          </a>
+          </TrackedAnchor>
           <div className="mt-6 grid grid-cols-2 gap-3 lg:hidden">
-            <a href={site.line} target="_blank" rel="noopener noreferrer" className="flex min-h-12 items-center justify-center bg-[#06c755] text-sm font-medium text-white">
+            <TrackedAnchor href={site.line} target="_blank" rel="noopener noreferrer" action="click_line" category="contact_block_mobile" label="LINE" className="flex min-h-12 items-center justify-center bg-[#06c755] text-sm font-medium text-white">
               LINE
-            </a>
-            <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="flex min-h-12 items-center justify-center bg-[#25d366] text-sm font-medium text-white">
+            </TrackedAnchor>
+            <TrackedAnchor href={site.whatsapp} target="_blank" rel="noopener noreferrer" action="click_whatsapp" category="contact_block_mobile" label="WhatsApp" className="flex min-h-12 items-center justify-center bg-[#25d366] text-sm font-medium text-white">
               WhatsApp
-            </a>
+            </TrackedAnchor>
           </div>
           <dl className="mt-8 hidden space-y-3 text-sm lg:block">
             {rows.map(([k, v]) => (
