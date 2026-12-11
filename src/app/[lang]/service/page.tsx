@@ -57,20 +57,31 @@ export default async function ServicePage(props: PageProps<"/[lang]/service">) {
           <p className="label text-accent">{sp.includes}</p>
           <h2 className="h-display mt-3 text-4xl">{sp.beyond}</h2>
           <div className="mt-10 grid gap-x-16 md:grid-cols-2">
-            {dict.services.map((s, i) => (
-              <div
-                key={s.title}
-                data-reveal
-                style={{ "--reveal-delay": `${(i % 2) * 100}ms` } as React.CSSProperties}
-                className="grid grid-cols-[3rem_1fr] border-t border-line py-7"
-              >
-                <span className="font-serif text-xl italic text-gold">{i + 1}.</span>
-                <div>
-                  <h3 className="text-lg font-medium">{s.title}</h3>
-                  <p className="mt-1 leading-relaxed text-muted">{s.text}</p>
+            {dict.services.map((s, i) => {
+              const isEnglishReportService = lang === "en" && s.title === "90-day reporting";
+              return (
+                <div
+                  key={s.title}
+                  data-reveal
+                  style={{ "--reveal-delay": `${(i % 2) * 100}ms` } as React.CSSProperties}
+                  className="grid grid-cols-[3rem_1fr] border-t border-line py-7"
+                >
+                  <span className="font-serif text-xl italic text-gold">{i + 1}.</span>
+                  <div>
+                    <h3 className="text-lg font-medium">{s.title}</h3>
+                    <p className="mt-1 leading-relaxed text-muted">{s.text}</p>
+                    {isEnglishReportService && (
+                      <Link
+                        href={localePath(lang, "/90-day-report-calculator/")}
+                        className="mt-3 inline-flex text-sm text-accent hover:underline"
+                      >
+                        Calculate your next 90-day report date <Arrow />
+                      </Link>
+                    )}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

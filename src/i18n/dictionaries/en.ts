@@ -1,9 +1,9 @@
 // English source dictionary. Every other language copies this exact shape (see type Dict).
 const en = {
   meta: {
-    title: "Pro Visa Bangkok | Thailand Visa Agency & Visa Agent in Bangkok",
+    title: "Visa Agent in Bangkok | Pro Visa Bangkok",
     description:
-      "Trusted Thailand visa agent & agency in Bangkok. Business visa consultant, work permit agency, Retirement, DTV, ED & LTR visas. Fast 15-min reply, free consultation.",
+      "Need a visa agent in Bangkok? Get clear guidance on Thai retirement, business, marriage, DTV, ED and work visas. Book a free consultation with Pro Visa Bangkok.",
   },
   nav: {
     visas: "Visas",
@@ -25,7 +25,7 @@ const en = {
     bookFree: "Book a free consultation",
     chatLine: "Chat on LINE",
     whatsapp: "WhatsApp us",
-    allVisas: "All visas",
+    allVisas: "Visa services in Bangkok",
     nextVisa: "Next visa",
     atAGlance: "At a glance",
     askAboutVisa: "Ask us about this visa",
@@ -41,7 +41,7 @@ const en = {
     eyebrow: "Welcome to Pro Visa Bangkok",
     titleA: "Your ",
     titleEm: "trusted",
-    titleB: " visa consultant in Thailand.",
+    titleB: " visa agent in Bangkok.",
     intro:
       "Straightforward visa services from a trusted Bangkok visa agency. Registered Thailand Privilege agents and business visa consultants for Work Permits, LTR, Retirement, DTV, and ED visas.",
     stats: ["Years of experience", "Satisfied clients", "Countries"],
@@ -142,8 +142,8 @@ const en = {
     { title: "Business consultation", short: "New or growing ventures", text: "Whether you’re starting a new venture or expanding an existing one, our consultants provide insight and assistance." },
   ],
   servicePage: {
-    title: "Choose the visa you need",
-    subtitle: "At Pro Visa Bangkok, we go beyond just visa processing. Not sure which visa applies to you? Ask us. The first consultation is free.",
+    title: "Visa Services in Bangkok",
+    subtitle: "Need a visa agent in Bangkok? We help with Thai visa extensions, retirement, marriage, business, DTV and ED visas, and work permits. Your first consultation is free.",
     includes: "Our services include",
     beyond: "Beyond the visa",
   },
