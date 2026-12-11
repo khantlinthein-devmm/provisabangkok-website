@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { localePath, locales } from "@/i18n/config";
-import { getAllPosts } from "@/lib/content";
+import { getAllPosts, getPost } from "@/lib/content";
 import { site } from "@/lib/site";
 import { tools } from "@/lib/tools";
 import { visaSlugs } from "@/lib/visas";
@@ -27,7 +27,24 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     })),
   );
-  // Articles are English only.
-  const posts = getAllPosts().map((p) => ({ url: `${site.url}/${p.slug}/`, lastModified: p.date }));
+  // Articles are English-only unless a translated article exists.
+  const posts = getAllPosts().map((p) => {
+    const thaiTranslation = getPost(p.slug, "th")?.meta.lang === "th";
+    return {
+      url: `${site.url}/${p.slug}/`,
+      lastModified: p.date,
+      ...(thaiTranslation
+        ? {
+            alternates: {
+              languages: {
+                en: `${site.url}/${p.slug}/`,
+                th: `${site.url}${localePath("th", `/${p.slug}/`)}`,
+                "x-default": `${site.url}/${p.slug}/`,
+              },
+            },
+          }
+        : {}),
+    };
+  });
   return [...translated, ...posts];
 }

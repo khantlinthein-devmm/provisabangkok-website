@@ -33,6 +33,7 @@ export type Post = {
   description: string;
   category: string;
   image?: string;
+  lang?: string;
 };
 
 export function getAllPosts(): Post[] {
@@ -43,11 +44,12 @@ export function getAllPosts(): Post[] {
     .sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
 }
 
-export function getPost(slug: string) {
-  const doc = read("posts", slug);
+export function getPost(slug: string, lang = "en") {
+  const translated = lang === "th" ? read("posts/th", slug) : null;
+  const doc = translated ?? read("posts", slug);
   if (!doc) return null;
   const { title, date, description = "", category = "", image } = doc.data;
-  return { meta: { slug, title, date, description, category, image } as Post, html: doc.html };
+  return { meta: { slug, title, date, description, category, image, lang: translated ? "th" : "en" } as Post, html: doc.html };
 }
 
 /** Visa page body in the requested language (falling back to English), with ids on its h2 sections. */

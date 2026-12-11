@@ -49,16 +49,17 @@ export function breadcrumbSchema(lang: Locale, items: { name: string; path: stri
   };
 }
 
-/** A blog post. Posts are English only, so they always point at the English URL. */
+/** A blog post, including translated articles when available. */
 export function articleSchema(post: Post) {
+  const lang = post.lang === "th" ? "th" : "en";
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    inLanguage: "en",
-    mainEntityOfPage: abs(localePath("en", `/${post.slug}/`)),
+    inLanguage: lang,
+    mainEntityOfPage: abs(localePath(lang, `/${post.slug}/`)),
     image: post.image ? abs(post.image) : undefined,
     author: { "@id": businessId },
     publisher: { "@id": businessId },

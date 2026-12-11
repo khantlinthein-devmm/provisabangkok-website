@@ -35,14 +35,22 @@ export async function generateMetadata(props: PageProps<"/[lang]/[slug]">): Prom
       alternates: alternates(lang as Locale, `/${slug}/`),
     };
   }
-  const post = getPost(slug);
+  const post = getPost(slug, lang);
   if (post) {
+    const hasThaiTranslation = Boolean(getPost(slug, "th")?.meta.lang === "th");
     return {
-      title: post.meta.title,
+      title:
+        slug === "what-is-tm30-thailands-address-notification-explained"
+          ? { absolute: post.meta.title }
+          : post.meta.title,
       description: post.meta.description,
       openGraph: { type: "article", images: post.meta.image ? [post.meta.image] : undefined },
-      // Articles are English only, so every language points search engines at the English URL.
-      alternates: { canonical: localePath("en", `/${slug}/`) },
+      alternates: {
+        canonical: localePath(post.meta.lang === "th" ? "th" : "en", `/${slug}/`),
+        languages: hasThaiTranslation
+          ? { en: `/${slug}/`, th: localePath("th", `/${slug}/`), "x-default": `/${slug}/` }
+          : undefined,
+      },
     };
   }
   return {};
@@ -57,7 +65,7 @@ export default async function Page(props: PageProps<"/[lang]/[slug]">) {
     const visa = visas.find((v) => v.slug === slug)!;
     return <VisaPage lang={lang} dict={dict} visa={visa} visas={visas} content={getVisaContent(slug, lang)} />;
   }
-  const post = getPost(slug);
+  const post = getPost(slug, lang);
   if (post) return <PostPage lang={lang} dict={dict} post={post} />;
   notFound();
 }
@@ -201,6 +209,7 @@ function VisaPage({
 
 function PostPage({ lang, dict, post }: { lang: Locale; dict: Dict; post: NonNullable<ReturnType<typeof getPost>> }) {
   const { meta, html } = post;
+  const contentLang = meta.lang ?? "en";
   const more = getAllPosts().filter((x) => x.slug !== meta.slug).slice(0, 3);
   const p = (path: string) => localePath(lang, path);
   return (
@@ -218,14 +227,14 @@ function PostPage({ lang, dict, post }: { lang: Locale; dict: Dict; post: NonNul
           <div className="hero-in">
             <Crumbs lang={lang} home={dict.common.home} label={dict.nav.blog} href="/blog/" />
           </div>
-          <h1 style={{ "--d": "120ms" } as React.CSSProperties} className="hero-in h-display mt-6 text-4xl leading-[1.05] md:text-6xl" lang="en">
+          <h1 style={{ "--d": "120ms" } as React.CSSProperties} className="hero-in h-display mt-6 text-4xl leading-[1.05] md:text-6xl" lang={contentLang}>
             {meta.title}
           </h1>
           <p className="mt-6 text-sm text-muted">
             {formatDate(meta.date, lang)}
             {meta.category && <> · {meta.category}</>}
           </p>
-          {lang !== "en" && <p className="mt-4 inline-block border border-gold/60 px-3 py-1.5 text-sm text-accent">{dict.common.englishOnly}</p>}
+          {contentLang === "en" && lang !== "en" && <p className="mt-4 inline-block border border-gold/60 px-3 py-1.5 text-sm text-accent">{dict.common.englishOnly}</p>}
         </header>
         {meta.image && (
           <div className="wrap max-w-5xl">
@@ -234,13 +243,13 @@ function PostPage({ lang, dict, post }: { lang: Locale; dict: Dict; post: NonNul
             </div>
           </div>
         )}
-        <div className="wrap max-w-3xl py-14" lang="en">
+        <div className="wrap max-w-3xl py-14" lang={contentLang}>
           {/* AI Answer Snippet / Key Takeaway for GEO Search */}
           {meta.description && (
             <div className="mb-10 rounded border border-gold/60 bg-paper-2 p-6 shadow-sm">
               <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-accent">
                 <span className="h-2 w-2 rounded-full bg-gold" />
-                Quick Answer & Executive Summary
+                {contentLang === "th" ? "สรุปคำตอบ" : "Quick Answer & Executive Summary"}
               </div>
               <p className="mt-2 text-base font-medium leading-relaxed text-ink">
                 {meta.description}
