@@ -2,5 +2,12 @@ import type { MetadataRoute } from "next";
 import { site } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
-  return { rules: { userAgent: "*", allow: "/", disallow: ["/keystatic/", "/api/"] }, sitemap: `${site.url}/sitemap.xml` };
+  return {
+    rules: [
+      { userAgent: "*", allow: "/", disallow: ["/keystatic/", "/api/"] },
+      // Answer engines / AI assistants may read public pages for AEO/GEO visibility.
+      { userAgent: ["GPTBot", "ClaudeBot", "PerplexityBot", "Google-Extended"], allow: "/", disallow: ["/keystatic/", "/api/"] },
+    ],
+    sitemap: `${site.url}/sitemap.xml`,
+  };
 }

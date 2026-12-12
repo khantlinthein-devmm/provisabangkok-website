@@ -31,7 +31,7 @@ export function businessSchema(lang: Locale, description: string) {
     hasMap: site.mapUrl,
     areaServed: { "@type": "Country", name: "Thailand" },
     knowsLanguage: ["en", "th", "ru", "zh", "ko"],
-    sameAs: [site.facebook, site.line],
+    sameAs: [site.facebook, site.line, site.whatsapp],
   };
 }
 
@@ -57,6 +57,7 @@ export function articleSchema(post: Post) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
+    dateModified: post.date,
     inLanguage: "en",
     mainEntityOfPage: abs(localePath("en", `/${post.slug}/`)),
     image: post.image ? abs(post.image) : undefined,

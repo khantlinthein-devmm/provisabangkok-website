@@ -71,3 +71,13 @@ Please contact us to learn more.
 - Thailand immigration procedures and requirements may change
 - Ensure all documents are accurate and complete to avoid delays
 - Visa processing fees are non-refundable
+
+## Retirement Visa Cost, Dependents and Re-entry
+
+The total fee depends on whether this is a first-time application or renewal, whether you apply inside or outside Thailand, whether fund support is needed, whether a dependent is added, whether you need multiple entry or a re-entry permit, and whether you need Thai bank account help.
+
+To confirm the exact total, please send your passport biodata page, latest entry stamp and expiry date, age, nationality, Thai bank status, and available balance or monthly income.
+
+Dependent eligibility depends on the relationship and documents. Please send proof of relationship, both passport biodata pages, current stamps and expiry dates, and where you both are now.
+
+If you plan to travel, tell us before leaving Thailand so renewal and re-entry options can be checked. Leaving Thailand without the correct re-entry permit can affect your permission to stay.
