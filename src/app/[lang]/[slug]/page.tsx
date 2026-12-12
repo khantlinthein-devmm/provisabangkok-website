@@ -9,7 +9,8 @@ import JsonLd from "@/components/JsonLd";
 import { formatDate, getDictionary, localePath, locales, type Dict, type Locale } from "@/i18n";
 import { getAllPosts, getPost, getVisaContent } from "@/lib/content";
 import { alternates } from "@/lib/seo";
-import { articleSchema, breadcrumbSchema } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { visaFaqs } from "@/lib/faqs";
 import { site } from "@/lib/site";
 import { getVisas, isVisaSlug, visaImages, visaSlugs, type LocalVisa } from "@/lib/visas";
 
@@ -100,6 +101,7 @@ function VisaPage({
   content: ReturnType<typeof getVisaContent>;
 }) {
   const { html, headings } = content;
+  const faqs = lang === "en" ? (visaFaqs[visa.slug] ?? []) : [];
   const index = visas.findIndex((v) => v.slug === visa.slug);
   const next = visas[(index + 1) % visas.length];
   const p = (path: string) => localePath(lang, path);
@@ -113,6 +115,7 @@ function VisaPage({
           { name: visa.title, path: `/${visa.slug}/` },
         ])}
       />
+      {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
       <section className="border-b border-line">
         <div className="wrap grid gap-10 py-10 md:py-16 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
@@ -179,6 +182,19 @@ function VisaPage({
             </details>
           )}
           <div className="prose-content" dangerouslySetInnerHTML={{ __html: html }} />
+          {faqs.length > 0 && (
+            <section className="mt-14 border-t border-line pt-10">
+              <h2 className="h-display text-3xl">Frequently Asked Questions</h2>
+              <div className="mt-6 divide-y divide-line">
+                {faqs.map((faq) => (
+                  <div key={faq.question} className="py-5">
+                    <h3 className="font-medium">{faq.question}</h3>
+                    <p className="mt-2 text-muted">{faq.answer}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
           <p className="mt-12 border-t border-line pt-6 text-sm text-muted">{dict.common.changesNote}</p>
         </article>
       </div>

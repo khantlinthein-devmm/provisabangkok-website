@@ -22,6 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const translated = pages.flatMap((path) =>
     locales.map((lang) => ({
       url: `${site.url}${localePath(lang, path)}`,
+      lastModified: "2026-12-12",
       alternates: {
         languages: Object.fromEntries(locales.map((l) => [l === "zh" ? "zh-Hans" : l, `${site.url}${localePath(l, path)}`])),
       },

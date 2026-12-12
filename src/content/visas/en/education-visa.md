@@ -49,3 +49,17 @@ We provide essential consultation and guidance throughout the process, ensuring 
 - Approval letter from the concerned Thai authority
 - Confirmation letter from the host religious organization
 - Religious organization’s registration certificate
+
+## MOE Approval, Timeline and Blue Paper
+
+MOE approval is the Ministry of Education approval for your study programme. It is a step before the visa-change process, not the visa stamp itself.
+
+- The process starts only after full payment is received.
+- Please prepare your passport, TM30 and photos. Some nationalities also need a Police Clearance Certificate.
+- MOE approval can take about 3-4 weeks, so please allow about 5 weeks in total.
+- After MOE approval, the school books the visa-change appointment.
+- Immigration may not give the stamp on that day and may give a blue paper with a return date. You return on that date for the stamp.
+- For a language school ED visa, you normally go to Immigration every 3 months for extension. Programmes of 1 year or more may require leaving and re-entering Thailand every 8 months.
+- An ED visa is for study only and does not allow legal work in Thailand.
+
+The total fee depends on the language or programme, duration, and whether Immigration fees are included. Send your passport biodata page, current stamp and expiry date, nationality and chosen language so the exact total for your case can be confirmed.
