@@ -305,7 +305,7 @@ const en = {
     },
   } as Record<string, { title: string; short: string; forWhom: string; duration: string; facts: [string, string][] }>,
   tools: {
-    hubTitle: "Free visa tools",
+    hubTitle: "Thailand Visa Tools",
     hubSubtitle: "Find your visa, check your funds, get your document checklist, never miss a 90-day report, and book a consultation.",
     open: "Open tool",
     privateNote: "Everything is calculated on your device. Nothing is sent until you choose to contact us.",
