@@ -25,8 +25,8 @@ export default async function ContactPage(props: PageProps<"/[lang]/contact-us">
         </div>
         <iframe
           title={dict.contact.findOffice}
-          src={`https://www.google.com/maps?q=${encodeURIComponent(`${site.address.line1}, ${site.address.line2}`)}&output=embed`}
-          className="mt-6 h-[28rem] w-full border border-line grayscale-[60%]"
+          src={site.mapEmbedUrl}
+          className="mt-6 h-[28rem] w-full border border-line"
           loading="lazy"
         />
       </section>
