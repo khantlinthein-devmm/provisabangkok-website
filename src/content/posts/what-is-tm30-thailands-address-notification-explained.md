@@ -3,6 +3,7 @@ title: "TM30 Thailand: What It Is & How to File Online"
 date: "2026-10-19"
 description: "Find out who must file a TM30 in Thailand, when to notify Immigration, which documents to prepare, and how the responsible host can file online."
 category: "Thailand Immigration"
+image: "/images/blog/90-day-visa-thailand-your-complete-guide-to-long-term-stay/image.jpg"
 ---
 
 **TM30 is Thailand's notification of a foreign national's place of residence.** The house-master, property owner or possessor, or hotel manager who accommodates the foreign national is responsible for notifying Immigration within 24 hours of the person taking up residence. The foreign national should ask the host for the receipt and keep it as proof.
