@@ -159,17 +159,15 @@ export default async function Home(props: PageProps<"/[lang]">) {
         </div>
       </section>
 
-      {/* Interactive Visa Assessment & Free tools */}
+      {/* Interactive Visa Assessment */}
       <section className="border-t border-line bg-paper-2/60 py-14 md:py-24">
         <div className="wrap">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
-            <div className="lg:col-span-5" data-reveal>
-              <p className="label text-accent">{h.toolsEyebrow}</p>
+            <div className="lg:col-span-5 lg:sticky lg:top-28" data-reveal>
+              <p className="label text-accent">{lang === "th" ? "แบบประเมินวีซ่า" : "Visa assessment"}</p>
               <h2 className="h-display mt-3 text-4xl leading-tight md:text-5xl">{dict.tools.finder.title}</h2>
               <p className="mt-4 text-muted leading-relaxed">{dict.tools.finder.short}</p>
-              <div className="mt-8 border-t border-line pt-6">
-                <ToolCards lang={lang} dict={dict} exclude="finder" />
-              </div>
+              <p className="mt-6 border-t border-line pt-6 text-sm leading-relaxed text-muted">{dict.tools.privateNote}</p>
             </div>
             <div className="lg:col-span-7 bg-paper border border-gold/40 p-6 md:p-10 shadow-lg" data-reveal>
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-gold/50 bg-paper-2 px-3 py-1 text-xs font-semibold text-accent">
@@ -183,6 +181,21 @@ export default async function Home(props: PageProps<"/[lang]">) {
               />
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Free Tools */}
+      <section className="border-t border-line py-14 md:py-24">
+        <div className="wrap">
+          <div className="flex flex-wrap items-end justify-between gap-6" data-reveal>
+            <div>
+              <p className="label text-accent">{h.toolsEyebrow}</p>
+              <h2 className="h-display mt-3 max-w-xl text-4xl leading-tight md:text-5xl">{h.toolsTitle}</h2>
+              <p className="mt-4 max-w-2xl text-muted leading-relaxed">{h.toolsIntro}</p>
+            </div>
+            <Link href={p("/tools/")} className="link text-sm">{dict.tools.hubTitle}</Link>
+          </div>
+          <ToolCards lang={lang} dict={dict} exclude="finder" className="mt-10" />
         </div>
       </section>
 

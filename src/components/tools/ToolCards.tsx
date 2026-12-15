@@ -16,7 +16,7 @@ export default function ToolCards({ lang, dict, className = "", exclude }: { lan
             href={localePath(lang, t.path)}
             data-reveal
             style={{ "--reveal-delay": `${i * 80}ms` } as React.CSSProperties}
-            className="group flex items-center gap-4 bg-paper p-5 transition-colors hover:bg-paper-2 sm:flex-col sm:items-start sm:gap-0 sm:p-7"
+            className="group flex min-w-0 items-center gap-4 bg-paper p-5 transition-colors hover:bg-paper-2 sm:flex-col sm:items-start sm:gap-0 sm:p-7"
           >
             <span className="text-metal w-10 shrink-0 text-center font-serif text-3xl lining-nums sm:w-auto sm:text-left sm:text-4xl">{t.mark}</span>
             <h3 className="flex-1 font-serif text-xl leading-tight group-hover:text-accent sm:mt-6 sm:flex-none sm:text-2xl">{copy.title}</h3>
