@@ -2,9 +2,9 @@ import type { Dict } from "./en";
 
 const th: Dict = {
   meta: {
-    title: "ที่ปรึกษาวีซ่าที่คุณไว้วางใจในประเทศไทย",
+    title: "Visa Agent Bangkok | Pro Visa Bangkok",
     description:
-      "บริการรับทำวีซ่าและต่อวีซ่าไทยครบวงจร ED Visa เรียนภาษา วีซ่าเกษียณ วีซ่าทำงาน Non-B Work Permit และรายงานตัว 90 วัน โดยทีมงานมืออาชีพ ปรึกษาฟรี",
+      "Professional Thailand visa and extension services for education, retirement, business, work permits and 90-day reporting. Contact Pro Visa Bangkok for guidance.",
   },
   nav: {
     visas: "บริการวีซ่า",
