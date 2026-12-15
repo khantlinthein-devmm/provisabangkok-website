@@ -1,9 +1,9 @@
 // English source dictionary. Every other language copies this exact shape (see type Dict).
 const en = {
   meta: {
-    title: "Pro Visa Bangkok | Thailand Visa Agency & Work Permit Services",
+    title: "Visa Agent in Bangkok | Pro Visa Bangkok",
     description:
-      "Trusted Thailand visa agency in Bangkok. Expert assistance for ED visa, Retirement visa, Non-B work permit, LTR visa and 90-day report. Free consultation.",
+      "Need a visa agent in Bangkok? Get clear guidance on Thai retirement, business, marriage, DTV, ED and work visas. Book a free consultation with Pro Visa Bangkok.",
   },
   nav: {
     visas: "Visa Services",
@@ -25,7 +25,7 @@ const en = {
     bookFree: "Book a free consultation",
     chatLine: "Chat on LINE",
     whatsapp: "WhatsApp us",
-    allVisas: "All visas",
+    allVisas: "Visa services in Bangkok",
     nextVisa: "Next visa",
     atAGlance: "At a glance",
     askAboutVisa: "Ask us about this visa",
@@ -41,9 +41,9 @@ const en = {
     eyebrow: "Welcome to Pro Visa Bangkok",
     titleA: "Your ",
     titleEm: "trusted",
-    titleB: " visa consultant in Thailand.",
+    titleB: " visa agent in Bangkok.",
     intro:
-      "Straightforward, simplified visa assistance from an experienced team. Registered agents for the Thailand Privilege Card, specialising in LTR, retirement and other long-stay visas.",
+      "Straightforward visa services from a trusted Bangkok visa agency. Registered Thailand Privilege agents and business visa consultants for Work Permits, LTR, Retirement, DTV, and ED visas.",
     stats: ["Years of experience", "Satisfied clients", "Countries"],
     heroAlt: "Welcome to Pro Visa Bangkok",
     servicesEyebrow: "Our services",
@@ -142,8 +142,8 @@ const en = {
     { title: "Business consultation", short: "New or growing ventures", text: "Whether you’re starting a new venture or expanding an existing one, our consultants provide insight and assistance." },
   ],
   servicePage: {
-    title: "Choose the visa you need",
-    subtitle: "At Pro Visa Bangkok, we go beyond just visa processing. Not sure which visa applies to you? Ask us. The first consultation is free.",
+    title: "Visa Services in Bangkok",
+    subtitle: "Need a visa agent in Bangkok? We help with Thai visa extensions, retirement, marriage, business, DTV and ED visas, and work permits. Your first consultation is free.",
     includes: "Our services include",
     beyond: "Beyond the visa",
   },
@@ -248,14 +248,14 @@ const en = {
     },
     "education-visa": {
       title: "Education Visa",
-      short: "Non-Immigrant “ED” visa to study in Thailand, with school referrals and document preparation.",
+      short: "Need a Thailand ED visa? We help review eligible study programmes, school documents and application steps in Bangkok. Requirements vary by course and where you apply.",
       forWhom: "Students, interns and Buddhism studies",
-      duration: "Up to 1 year",
+      duration: "Depends on programme and approval",
       facts: [
-        ["Length", "Up to 1 year"],
-        ["Reporting", "Every 90 days"],
-        ["Requires", "Enrolment at a recognised school"],
-        ["Work allowed", "No"],
+        ["Visa and stay terms", "Depend on category, programme and approval"],
+        ["Reporting", "90-day address report if staying in Thailand over 90 days"],
+        ["Requires", "An eligible course or approved education activity"],
+        ["Work allowed", "The ED visa does not grant work authorization"],
       ],
     },
     "muay-thai-education-visa": {

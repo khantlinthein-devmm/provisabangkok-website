@@ -8,7 +8,14 @@ export async function generateMetadata(props: PageProps<"/[lang]/90-day-report-c
   const { lang } = await props.params;
   const dict = await getDictionary(lang);
   const t = dict.tools.report;
-  return { title: t.title, description: t.short, alternates: alternates(lang as Locale, "/90-day-report-calculator/") };
+  return {
+    title:
+      lang === "en"
+        ? { absolute: "Thailand 90-Day Report Calculator – Check Your Due Date" }
+        : t.title,
+    description: t.short,
+    alternates: alternates(lang as Locale, "/90-day-report-calculator/"),
+  };
 }
 
 export default async function Page(props: PageProps<"/[lang]/90-day-report-calculator">) {
