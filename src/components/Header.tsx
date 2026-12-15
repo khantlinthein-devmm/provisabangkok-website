@@ -101,9 +101,9 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dict["nav"] }
               </ul>
             )}
           </div>
-          <Link href={localePath(lang, "/book-consultation/")} className="btn hidden py-2 md:inline-flex">
-            {nav.book}
-          </Link>
+          <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="hidden min-h-10 items-center rounded bg-[#25d366] px-4 py-2 text-sm font-semibold text-white hover:opacity-90 md:inline-flex">
+            WhatsApp
+          </a>
           <button type="button" className="-mr-3 min-h-11 px-3 text-sm font-medium xl:hidden" aria-expanded={open} onClick={() => setOpen((o) => !o)}>
             {open ? nav.close : nav.menu}
           </button>
@@ -123,9 +123,6 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dict["nav"] }
                 {item.label}
               </Link>
             ))}
-            <Link href={localePath(lang, "/book-consultation/")} onClick={close} className="btn mt-4 justify-center">
-              {nav.book}
-            </Link>
             <a
               href={site.whatsapp}
               target="_blank"
@@ -138,6 +135,9 @@ export default function Header({ lang, nav }: { lang: Locale; nav: Dict["nav"] }
               </svg>
               Chat on WhatsApp
             </a>
+            <Link href={localePath(lang, "/book-consultation/")} onClick={close} className="btn-ghost mt-3 justify-center">
+              {nav.book}
+            </Link>
             <a href={`tel:${site.phoneIntl}`} className="btn-ghost mt-3 justify-center">
               {nav.call} {site.phone}
             </a>

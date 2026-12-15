@@ -1,65 +1,39 @@
 ---
 title: "Education Visa"
-description: "The Thailand Non-Immigrant Education \"ED\" Visa offers a unique opportunity to pursue educational goals while staying in this captivating country."
+description: "Need an Education Visa (ED visa) in Bangkok? Get help checking eligible study programmes, school documents, application steps and extension options. Requirements depend on your course and place of application."
 image: "/images/Education.jpg"
 ---
-The Thailand Non-Immigrant Education “ED” Visa offers a unique opportunity to pursue educational goals while staying in this captivating country.
+Thailand's Non-Immigrant ED visa covers qualifying study and other approved education-related activities. The eligible activity, application route and supporting documents depend on the programme and the Thai embassy or consulate handling the application.
 
-One key advantage of the Thai ED Visa is that it allows you to stay in Thailand for the entire visa duration, eliminating the need for frequent “visa runs.” However, visa holders must report to the Royal Thai Immigration office every 90 days to confirm their address.
+Pro Visa Bangkok can help applicants in Bangkok review their study plans, coordinate with an education provider, prepare supporting documents and understand the next steps. The school and immigration authorities determine eligibility and approval; requirements can differ by course and application location.
 
-If you’re considering obtaining a One-Year Non-Immigrant Education “ED” Visa, our services are comprehensive. We can refer you to reputable schools and assist with documentation preparation for submission to either the Royal Thai Immigration office or a Royal Thai Embassy/Consulate in your home country or in Thailand. We also keep our clients well-informed about any changes in Thai Immigration regulations, ensuring a successful journey towards acquiring the Thai Education “ED” Visa.
+## Who may qualify for an ED visa?
 
-We provide essential consultation and guidance throughout the process, ensuring a smooth application and compliance with Thai Immigration requirements.
+The ED category includes different purposes, such as studying at a school or university, taking an approved short course, training, an internship, or certain religious studies. Not every school or course qualifies. Confirm that the programme and provider meet the requirements for the specific ED purpose before applying.
 
-## To Study at a Higher Education Level - (University and College)
+## Documents commonly requested
 
-- Passport or travel document with a validity of not less than 6 months with at least two blank pages
-- Photograph of the applicant, taken within the past six months
-- Letter confirming enrolment details from the school signed by an authorized person together with a copy of the ID card or passport of the signer
-- University’s registration certificate.
-- Academic certificate from previous education level
+The official Thailand e-Visa guidance lists documents such as:
 
-## Internship (Curricular internship), Attending Workshop Training or Seminar Organized by International Organization
+- Passport biodata page and a recent photograph.
+- Evidence of the applicant's current location.
+- Financial evidence for tuition and living expenses, where required.
+- A supporting letter from the relevant education authority or organization.
+- An enrollment or acceptance letter from the school or institution, signed by an authorized person.
 
-- Passport or travel document with a validity of not less than 6 months with at least two blank pages
-- Photograph of the applicant, taken within the past six months
-- Letter confirming the internship/participation in a program from the company/international organization
-- Letter confirming the curricular internship from the visa applicant’s university/educational institute
+This is a general guide, not a complete checklist for every applicant. The relevant embassy or consulate may request different or additional documents. Check the current requirements for your course and place of application before submitting.
 
-## Buddhism Studies (Monk) or Performing Buddhism Ritual Activities
+## How to apply
 
-- Passport or travel document with a validity of not less than 6 months with at least two blank pages
-- Photograph of the applicant, taken within the past six months
-- Approval letter from the National office of Buddhism
-- Confirmation letter from the host temple
-- Academic certificate from the previous level
+1. Confirm that the course and education provider qualify for the ED purpose you plan to apply under.
+2. Ask the provider for the acceptance and supporting letters required by the relevant authority.
+3. Check the current checklist and application route with the Thai embassy or consulate responsible for your location, or use the official [Thailand e-Visa portal](https://thaievisa.go.th/visa/non-immigrant-ed).
+4. Submit the application and wait for the decision before making plans that depend on approval.
 
-## Foreigner wishes to perform Buddhism ritual activities
+If you are already in Thailand, an extension or change of status is a separate process. Eligibility, documents and permitted stay depend on the applicant's circumstances and Immigration's decision. Do not assume that the visa's validity period is the same as the period of stay granted in Thailand.
 
-- Passport or travel document with a validity of not less than 6 months with at least two blank pages
-- Photograph of the applicant, taken within the past six months
-- Travel booking confirmation
-- Financial evidence, e.g., bank statements, proof of earnings, proof of sponsorship from a third party
-- Confirmation letter from the host temple
+## Need help with an ED visa in Bangkok?
 
-## Foreigners Seeking to Promote or Involve in a Religious Mission with Approval from the Thai Concerned authority
+We can help you review your course, prepare a document checklist and discuss the application steps. [Contact Pro Visa Bangkok](/contact-us/) for a free initial consultation. You can also use our [document checklist](/document-checklist/) to organize your paperwork.
 
-- Passport or travel document with a validity of not less than 6 months with at least two blank pages
-- Photograph of the applicant, taken within the past six months
-- Approval letter from the concerned Thai authority
-- Confirmation letter from the host religious organization
-- Religious organization’s registration certificate
-
-## MOE Approval, Timeline and Blue Paper
-
-MOE approval is the Ministry of Education approval for your study programme. It is a step before the visa-change process, not the visa stamp itself.
-
-- The process starts only after full payment is received.
-- Please prepare your passport, TM30 and photos. Some nationalities also need a Police Clearance Certificate.
-- MOE approval can take about 3-4 weeks, so please allow about 5 weeks in total.
-- After MOE approval, the school books the visa-change appointment.
-- Immigration may not give the stamp on that day and may give a blue paper with a return date. You return on that date for the stamp.
-- For a language school ED visa, you normally go to Immigration every 3 months for extension. Programmes of 1 year or more may require leaving and re-entering Thailand every 8 months.
-- An ED visa is for study only and does not allow legal work in Thailand.
-
-The total fee depends on the language or programme, duration, and whether Immigration fees are included. Send your passport biodata page, current stamp and expiry date, nationality and chosen language so the exact total for your case can be confirmed.
+*Requirements change and may vary by programme and application location. Confirm the latest checklist with the responsible Thai embassy or consulate and the relevant education provider.*
