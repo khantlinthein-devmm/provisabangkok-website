@@ -17,7 +17,9 @@ export const site = {
   facebook: "https://www.facebook.com/profile.php?id=61559240948956",
   messenger: "https://m.me/61559240948956",
   mapUrl:
-    "https://www.google.com/maps/search/?api=1&query=300+Soi+Onnuch+10+Suan+Luang+Bangkok+10250",
+    "https://www.google.com/maps/search/?api=1&query=Pro+Visa+Bangkok%2C+300+Soi+Onnuch+10%2C+Suan+Luang%2C+Bangkok+10250",
+  mapEmbedUrl:
+    "https://www.google.com/maps?q=Pro+Visa+Bangkok%2C+300+Soi+Onnuch+10%2C+Suan+Luang%2C+Bangkok+10250&output=embed",
   // Figures shown on the original website.
   stats: [
     { value: "25+", label: "Years of experience" },
