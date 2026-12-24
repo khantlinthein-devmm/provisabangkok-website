@@ -71,11 +71,11 @@ Below is our updated **2026 ranking of the 7 best cities in Thailand for retiree
 
 Whichever city you choose, your long-stay paperwork follows the same core Thai Immigration rules:
 
-1. **Choose the right visa:** Most retirees opt for the **Non-Immigrant O (Retirement)** visa rather than the Non-O-A because Non-O does not currently carry the mandatory 3,000,000 THB health insurance rule. See our full [Thailand Retirement Visa guide](/en/retirement-visa/) or compare all options on our [O Retirement Visas Comparison Chart](/en/o-retirement-visas-features-comparison-chart/).
-2. **Check your 800,000 THB / 65,000 THB requirement early:** Use our free [Visa Funds Checker](/en/visa-funds-checker/) to verify whether your Thai bank deposit or monthly income qualifies.
-3. **If you are married to a Thai citizen (common in Isan & upcountry):** Compare the 800,000 THB Retirement requirement with the 400,000 THB [Thai Marriage Visa](/en/marriage-visa/) option.
-4. **Stay compliant every 90 days:** Regardless of your province, you must file **90-day reports** and ensure your landlord files **TM30**. Track your upcoming dates with our [90-day Report Calculator](/en/90-day-report-calculator/).
+1. **Choose the right visa:** Most retirees opt for the **Non-Immigrant O (Retirement)** visa rather than the Non-O-A because Non-O does not currently carry the mandatory 3,000,000 THB health insurance rule. See our full [Thailand Retirement Visa guide](/retirement-visa/) or compare all options on our [O Retirement Visas Comparison Chart](/o-retirement-visas-features-comparison-chart/).
+2. **Check your 800,000 THB / 65,000 THB requirement early:** Use our free [Visa Funds Checker](/visa-funds-checker/) to verify whether your Thai bank deposit or monthly income qualifies.
+3. **If you are married to a Thai citizen (common in Isan & upcountry):** Compare the 800,000 THB Retirement requirement with the 400,000 THB [Thai Marriage Visa](/marriage-visa/) option.
+4. **Stay compliant every 90 days:** Regardless of your province, you must file **90-day reports** and ensure your landlord files **TM30**. Track your upcoming dates with our [90-day Report Calculator](/90-day-report-calculator/).
 
 ## Need Help Setting Up Your Retirement Visa?
 
-Whether you are converting a tourist or visa-exempt entry into a Non-O Retirement Visa in Bangkok, opening a Thai bank account, or preparing your annual renewal, **Pro Visa Bangkok** handles the paperwork smoothly. [Contact us for a free consultation](/en/contact-us/) or run through our [Document Checklist](/en/document-checklist/) to get started.
+Whether you are converting a tourist or visa-exempt entry into a Non-O Retirement Visa in Bangkok, opening a Thai bank account, or preparing your annual renewal, **Pro Visa Bangkok** handles the paperwork smoothly. [Contact us for a free consultation](/contact-us/) or run through our [Document Checklist](/document-checklist/) to get started.

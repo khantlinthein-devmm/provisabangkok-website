@@ -111,6 +111,6 @@ Visa review typically takes 5–10 business days once documents are complete. Pr
 
 Family Visas – If your family members will accompany you to Thailand, they can apply for separate visas (e.g., Non-Immigrant Visa Category “O”).
 
-- Prepare your paperwork in advance with our [Document Checklist](/en/document-checklist/)
-- Track mandatory stay check-ins with our [90-day Report Calculator](/en/90-day-report-calculator/)
-- [Contact our Bangkok business visa consultants](/en/contact-us/) for a free case review.
+- Prepare your paperwork in advance with our [Document Checklist](/document-checklist/)
+- Track mandatory stay check-ins with our [90-day Report Calculator](/90-day-report-calculator/)
+- [Contact our Bangkok business visa consultants](/contact-us/) for a free case review.
