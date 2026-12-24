@@ -106,7 +106,7 @@ Still deciding where to base yourself in Thailand? Here is how the top 7 retirem
 | **6** | **Koh Samui** | Relaxed tropical island pace & tight-knit European expat community | On-island airport & private hospitals for general care | Complex cases transfer to Surat Thani or Bangkok |
 | **7** | **Isan (Udon / Khon Kaen / Korat)** | Lowest living cost in Thailand & spacious homes | Major regional hospitals; popular for retirees with a Thai spouse | Fewer English-language services outside city hubs |
 
-For the full city-by-city breakdown, read our [7 Best Cities in Thailand for Retirees (2026 Guide)](/en/best-cities-in-thailand-for-retirees/). If you live upcountry with a Thai spouse, you can also compare the 800,000 THB Retirement requirement against the 400,000 THB [Thai Marriage Visa](/en/marriage-visa/).
+For the full city-by-city breakdown, read our [7 Best Cities in Thailand for Retirees (2026 Guide)](/best-cities-in-thailand-for-retirees/). If you live upcountry with a Thai spouse, you can also compare the 800,000 THB Retirement requirement against the 400,000 THB [Thai Marriage Visa](/marriage-visa/).
 
 ## Frequently Asked Questions (FAQ)
 
@@ -114,14 +114,14 @@ For the full city-by-city breakdown, read our [7 Best Cities in Thailand for Ret
 For an initial Non-O Retirement extension, 800,000 THB is typically required in your Thai bank account for 2 months before applying, then kept at 800,000 THB for 3 months after approval, and not below 400,000 THB for the rest of the year.
 
 **What is the main difference between Non-O and Non-O-A Retirement Visas?**
-Non-O can be applied for or converted inside Thailand and does not currently mandate 3,000,000 THB health insurance. Non-O-A must be applied for at a Thai Embassy abroad and requires 3,000,000 THB / US$100,000 health insurance coverage. See our [O Retirement Visas Comparison Chart](/en/o-retirement-visas-features-comparison-chart/) for details.
+Non-O can be applied for or converted inside Thailand and does not currently mandate 3,000,000 THB health insurance. Non-O-A must be applied for at a Thai Embassy abroad and requires 3,000,000 THB / US$100,000 health insurance coverage. See our [O Retirement Visas Comparison Chart](/o-retirement-visas-features-comparison-chart/) for details.
 
 **Can I switch from a Tourist Visa or Visa Exemption to a Non-O Retirement Visa inside Thailand?**
 Yes, eligible applicants aged 50+ can convert from a Tourist Visa or Visa Exemption to a 90-day Non-O visa in Thailand (with sufficient remaining days on their current stamp and qualifying funds), followed by a 1-year extension.
 
 ## Helpful Tools & Next Steps
 
-- Check whether your savings or pension meet the threshold with our [Visa Funds Checker](/en/visa-funds-checker/)
-- Build your printable paperwork list with our [Document Checklist](/en/document-checklist/)
-- Track your mandatory 90-day immigration check-ins with our [90-day Report Calculator](/en/90-day-report-calculator/)
-- [Contact Pro Visa Bangkok](/en/contact-us/) for a free retirement visa consultation in Bangkok or assistance with your Non-O application.
+- Check whether your savings or pension meet the threshold with our [Visa Funds Checker](/visa-funds-checker/)
+- Build your printable paperwork list with our [Document Checklist](/document-checklist/)
+- Track your mandatory 90-day immigration check-ins with our [90-day Report Calculator](/90-day-report-calculator/)
+- [Contact Pro Visa Bangkok](/contact-us/) for a free retirement visa consultation in Bangkok or assistance with your Non-O application.
