@@ -45,3 +45,7 @@ Planning to work in Thailand? Here’s your essential guide to securing a work p
 **After Approval:** Always carry your work permit, especially at your workplace. Note that you can only perform the job specified in your permit for the listed employer.
 
 This streamlined approach ensures you comply with Thai regulations, making your work experience in Thailand legal and hassle-free.
+
+## Need Help With Your Non-B Visa & Work Permit?
+
+Working with an experienced [business visa consultant in Thailand](/business-visa/) helps prevent missing company papers, WP3 delays, or embassy rejections. You can also prepare your paperwork with our [Document Checklist](/document-checklist/), track stay renewals with our [90-day Report Calculator](/90-day-report-calculator/), or [contact Pro Visa Bangkok](/contact-us/) for a free case review.
