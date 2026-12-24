@@ -1,11 +1,13 @@
 ---
 title: "Business Visa"
-description: "Non-Immigrant \"B\" Business Visa - Visas for Working or Doing Business in Thailand"
+description: "Trusted business visa consultant and business visa service in Thailand. Full support for Non-Immigrant B visa, WP3 approval, Work Permit, and company documents in Bangkok."
 image: "/images/Business-visa.jpg"
 ---
-**Non-Immigrant “B” Business Visa – Visas for Working or Doing Business in Thailand**
+**Non-Immigrant “B” Business Visa – Trusted Business Visa Consultant & Service in Thailand**
 
-The Thailand Non-Immigrant “B” Business Visa offers an attractive prospect for individuals seeking an extended stay in Thailand for business purposes, granting them the privilege to remain in the country for up to 15 months initially, with the added advantage of annual renewal options.
+Whether you are hiring foreign staff, relocating executives, or setting up operations in Bangkok, working with an experienced **business visa consultant in Thailand** helps you avoid costly delays. The Thailand Non-Immigrant “B” Business Visa allows an initial stay for business or employment, followed by 1-year renewable extensions once paired with a valid Thai Work Permit.
+
+Our end-to-end **business visa service in Thailand** handles document audits, Ministry of Labour (WP3) coordination, embassy/immigration submission guidance, and post-arrival compliance.
 
 **The application process is notably detailed, with specific requirements, necessitating applicants to fully commit to assembling a comprehensive visa package. That’s why we always recommend you contact us directly.**
 
@@ -85,6 +87,30 @@ These documents mirror those required from your employer, demonstrating the legi
 - Police clearance certificate from your home country (in some cases)
 - Medical certificate from a certified hospital in Thailand
 
+## Business Visa Process in Thailand (Step-by-Step)
+
+| Step | Stage | Who Prepares It | Typical Timeline |
+| :--- | :--- | :--- | :--- |
+| **1** | Document audit & eligibility check | Applicant + Pro Visa Bangkok | 1–2 business days |
+| **2** | WP3 approval letter (if employed in Thailand) | Thai employer & Ministry of Labour | 5–10 business days |
+| **3** | Non-Immigrant “B” visa submission | Applicant (Thai Embassy or in-country) | 5–10 business days |
+| **4** | Work Permit issuance & 1-year extension | Applicant + Thai employer | 7–15 business days |
+
+## Frequently Asked Questions (Business Visa Service in Thailand)
+
+**What does a business visa consultant in Thailand handle?**
+A consultant checks your eligibility, audits company registration and tax documents (DBD, Por Por 20, financial statements), coordinates Form WP3 approval, prepares invitation letters, and guides both the Non-B visa and Work Permit filings.
+
+**Can I apply for a Non-B Business Visa without a Thai Work Permit?**
+For short-term business meetings or negotiations without working in Thailand, you can apply with a company invitation letter. If you are employed or actively working in Thailand, a Thai Work Permit is mandatory.
+
+**How long does a Thailand Business Visa take to process?**
+Visa review typically takes 5–10 business days once documents are complete. Preparing company papers and WP3 approval beforehand usually adds 1–2 weeks.
+
 ## Additional Considerations
 
-Family Visas – If your family members will accompany you to Thailand, they can apply for separate visas (e.g., Non-Immigrant Visa Category “O”)
+Family Visas – If your family members will accompany you to Thailand, they can apply for separate visas (e.g., Non-Immigrant Visa Category “O”).
+
+- Prepare your paperwork in advance with our [Document Checklist](/en/document-checklist/)
+- Track mandatory stay check-ins with our [90-day Report Calculator](/en/90-day-report-calculator/)
+- [Contact our Bangkok business visa consultants](/en/contact-us/) for a free case review.
