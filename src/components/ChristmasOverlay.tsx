@@ -3,8 +3,6 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
-const STORAGE_KEY = "pvb_xmas_2026_dismissed";
-
 const FLAKES = Array.from({ length: 28 }, (_, i) => ({
   id: i,
   left: `${(i * 37) % 100}%`,
@@ -16,15 +14,7 @@ const FLAKES = Array.from({ length: 28 }, (_, i) => ({
 }));
 
 export default function ChristmasOverlay() {
-  const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    try {
-      if (!sessionStorage.getItem(STORAGE_KEY)) setOpen(true);
-    } catch {
-      setOpen(true);
-    }
-  }, []);
+  const [open, setOpen] = useState(true);
 
   useEffect(() => {
     if (!open) return;
@@ -37,11 +27,6 @@ export default function ChristmasOverlay() {
 
   function dismiss() {
     setOpen(false);
-    try {
-      sessionStorage.setItem(STORAGE_KEY, "1");
-    } catch {
-      // ignore storage errors
-    }
   }
 
   return (
