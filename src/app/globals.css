@@ -358,3 +358,36 @@ body {
 :lang(th) .h-display {
   line-height: 1.25;
 }
+
+/* Seasonal snowfall overlay */
+.snowflake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.95) 0%, rgba(226, 236, 250, 0.65) 100%);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+  animation: snowfall linear infinite;
+  will-change: transform;
+}
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -10px, 0);
+  }
+  50% {
+    transform: translate3d(var(--drift, 20px), 52vh, 0);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .snowfall-layer {
+    display: none;
+  }
+}
+@media print {
+  .snowfall-layer,
+  .christmas-popup {
+    display: none;
+  }
+}
