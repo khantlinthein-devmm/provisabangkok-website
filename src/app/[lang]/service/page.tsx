@@ -11,7 +11,11 @@ import { getVisas } from "@/lib/visas";
 export async function generateMetadata(props: PageProps<"/[lang]/service">): Promise<Metadata> {
   const { lang } = await props.params;
   const dict = await getDictionary(lang);
-  return { title: dict.servicePage.title, description: dict.servicePage.subtitle, alternates: alternates(lang as Locale, "/service/") };
+  const title =
+    lang === "en"
+      ? "Visa Services in Bangkok — Retirement, DTV, Privilege, LTR & Work Permits"
+      : dict.servicePage.title;
+  return { title, description: dict.servicePage.subtitle, alternates: alternates(lang as Locale, "/service/") };
 }
 
 export default async function ServicePage(props: PageProps<"/[lang]/service">) {

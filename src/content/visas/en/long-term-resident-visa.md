@@ -1,11 +1,22 @@
 ---
 title: "Long Term Resident (LTR) Visa"
-description: "Thailand offers four distinct categories under its LTR Visa scheme: Highly Skilled Professional, Wealthy Global Citizens, Wealthy Pensioner, and Work from"
+description: "Thailand LTR Visa (10-Year): BOI categories, income & investment rules, ฿50,000 government fee, insurance, FAQ, and Bangkok application assistance."
 image: "/images/LTR-Visa.png"
 ---
 ## Long Term Resident (LTR) Visas
 
-Thailand offers four distinct categories under its LTR Visa scheme: ***Highly Skilled Professional, Wealthy Global Citizens, Wealthy Pensioner, and Work from Thailand (Digital Nomads)***. While sharing common eligibility and basic requirements, each category has its unique qualifications.
+The **Thailand LTR (Long-Term Resident) Visa** is a **10-year renewable visa** administered by the Thailand Board of Investment (BOI) with a **฿50,000 government visa fee**, reduced **once-a-year immigration reporting**, and digital work permit privileges where eligible. Official source: [BOI LTR Portal (ltr.boi.go.th)](https://ltr.boi.go.th/).
+
+## LTR Visa Categories Comparison
+
+| Category | Key Income / Asset Requirement | Thai Investment | Health Insurance |
+| :--- | :--- | :--- | :--- |
+| **Wealthy Global Citizens** | US$1M+ assets & US$80,000/yr income (last 2 yrs) | US$500,000+ in Thailand | US$50,000+ or US$100,000 deposit |
+| **Wealthy Pensioners (50+)** | US$80,000/yr passive income (or US$40k + US$250k investment) | Optional unless income US$40k–$80k | US$50,000+ or US$100,000 deposit |
+| **Work-from-Thailand Professionals** | US$80,000/yr income (last 2 yrs) for qualifying overseas employer | Not required | US$50,000+ or US$100,000 deposit |
+| **Highly-Skilled Professionals** | US$80,000/yr income (or US$40k with Master’s/IP/research) in targeted industries | Not required | US$50,000+ or US$100,000 deposit |
+
+*Verify exact eligibility criteria directly on [ltr.boi.go.th](https://ltr.boi.go.th/), as BOI updates thresholds and employer definitions periodically.*
 
 ## Eligibility Requirements for All Categories
 
@@ -167,3 +178,20 @@ Personal income under the Long-Term Renewable (LTR) Visa is defined as “unearn
 **Verification Letter**
 
 A Verification Letter is requested on a case-by-case basis. The letter is issued from the country of his or her nationality or residence stating that the applicant has no criminal record (not older than 3 months), or a Thai police certificate issued by police clearance certificate center, special branch, royal Thai police. (if you wish to submit this document later (however must submit before qualification endorsement process), please upload a signed form, document request acknowledgement form for LTR application.
+
+## Frequently Asked Questions (FAQ)
+
+**Who qualifies for the Thailand LTR Visa?**
+Four groups qualify via BOI endorsement: Wealthy Global Citizens, Wealthy Pensioners (50+), Work-from-Thailand Professionals, and Highly-Skilled Professionals in targeted industries.
+
+**How much is the LTR Visa government fee?**
+The official Thai government LTR visa issuance fee is **฿50,000** (approximately US$1,500) for a 10-year multiple-entry visa. Contact us for agency assistance pricing.
+
+**How often do LTR holders report to Immigration?**
+Once per **year** instead of every 90 days.
+
+## Helpful Tools & Next Steps
+
+- Compare alternatives: [Thailand Privilege](/thailand-privilege-membership/) · [DTV Visa](/dtv-visa/) · [Retirement Visa](/retirement-visa/)
+- Not sure which visa fits? Use [Find Your Perfect Visa](/find-your-perfect-visa/)
+- [Contact Pro Visa Bangkok](/contact-us/) for a free LTR eligibility screening.

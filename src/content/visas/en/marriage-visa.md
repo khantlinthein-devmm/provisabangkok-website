@@ -1,44 +1,50 @@
 ---
 title: "Marriage Visa"
-description: "Embark on a Life Together in Thailand with Your Thai Spouse"
+description: "Thai Marriage Visa (Non-O) in Bangkok: ฿400,000 bank deposit or ฿40,000/month income. Eligibility, document checklist, work permit rules, FAQ, and free consultation."
 image: "/images/Married-visa.jpg"
 ---
-The Thai marriage visa is tailored for foreign nationals who have tied the knot with Thai citizens, offering an opportunity to build a life together in this beautiful country. This visa grants you the right to reside in Thailand for a year, with the option of annual renewal provided you meet the stipulated requirements. Moreover, it opens doors to various privileges, including property ownership, bank account establishment, vehicle registration, and even employment opportunities within Thailand.
+## What Is the Thai Marriage Visa (Non-O)?
 
-To secure a marriage visa, it’s essential to ensure that both you and your partner meet the following criteria:
+The **Thai Marriage Visa (Non-Immigrant O)** allows foreign nationals legally married to a Thai citizen to live in Thailand for **1 year at a time** (renewable annually). Applicants must show either **฿400,000 in a Thai bank account** for at least 2 months before applying or a **monthly income of at least ฿40,000**.
 
-You must be legally married to a Thai citizen.
+## Key Eligibility & Financial Requirements
 
-Financial eligibility is crucial, whether through maintaining THB 400,000 in a Thai bank account for two months prior to application or demonstrating a monthly income of at least THB 40,000.
+| Requirement | Standard Rule |
+| :--- | :--- |
+| **Legal Marriage** | Legally married to a Thai citizen (Kor Ror 2 / Kor Ror 3, or Kor Ror 22 if married abroad) |
+| **Bank Deposit Option** | At least **฿400,000** in a Thai bank account in the applicant’s name for **2 months** prior to application |
+| **Monthly Income Option** | At least **฿40,000/month** supported by embassy letter or verified Thai tax/bank records |
+| **Reporting & Re-entry** | 90-day address reporting applies; obtain a **re-entry permit** before leaving Thailand |
+| **Working in Thailand** | A **Thai Work Permit is still required** before starting any employment |
 
-During your stay, regular reporting to the immigration office every 90 days is mandatory if your stay exceeds this duration. For those with multiple-entry visas, the flexibility to exit and re-enter at any time is available. However, holders of single-entry visas or those with extensions must obtain a re-entry permit before leaving Thailand.
+> **Important note on working:** Holding a Thai Marriage Visa **does not automatically allow you to work**. You may apply for a Thai Work Permit with lower employer capital/Thai staff ratios than a standard Non-B setup, but you must hold an approved Work Permit before working.
 
-Additionally, the marriage visa permits you to pursue employment opportunities in Thailand. Throughout the application process, you may be required to furnish an updated bank statement and a letter confirming the deposit of funds from an overseas source for at least two months.
+## Required Documents
 
-For further information and guidance regarding the application process, feel free to reach out to us. Our experienced team is dedicated to assisting you every step of the way, ensuring a smooth and successful journey towards obtaining your Thai marriage visa.
+- Valid passport (at least 6 months validity) and copies of latest entry stamp / visa pages
+- Thai spouse’s national ID card and house registration (*Tabien Baan*)
+- Official marriage certificate (*Kor Ror 3*) and marriage registry extract (*Kor Ror 2* — or *Kor Ror 22* for overseas marriages)
+- Bank book, updated bank statement, and Thai bank guarantee letter (for the ฿400,000 option), or verified income documents (for the ฿40,000/month option)
+- Photos of the couple together at home (including visible house number) and a hand-drawn map to the residence
+- TM.30 notification of residence from the landlord or homeowner
 
-Take the first step towards building a fulfilling life alongside your Thai spouse in Thailand. Contact us today for comprehensive assistance and expert advice.
+## Frequently Asked Questions (FAQ)
 
-## Ready to Begin Your Thai Adventure?
+**Can I work in Thailand on a Marriage Visa?**
+Yes, **only after obtaining a valid Thai Work Permit**. The Marriage Visa itself permits residence, not employment.
 
-Don’t let false promises complicate your journey. Choose Pro Visa Bangkok for trusted, transparent visa and support services, ensuring a hassle-free experience every step of the way. Our dedicated team is committed to making your Thailand dreams a reality.
+**How long must the ฿400,000 stay in my Thai bank account?**
+For an extension of stay based on marriage, the ฿400,000 must be seasoned in a Thai bank account in your sole name for at least **2 months** prior to filing (some immigration offices check funds during the under-consideration period as well).
 
-Contact us today to embark on your unforgettable Thai experience with confidence and peace of mind. Let us be your trusted partner in navigating the complexities of living and thriving in Thailand.
+**What is the difference between a Marriage Visa and a Retirement Visa?**
+A Marriage Visa requires **฿400,000** deposit or **฿40,000/month** income (no minimum age) for spouses of Thai citizens. A [Thailand Retirement Visa](/retirement-visa/) requires age **50+** and **฿800,000** deposit or **฿65,000/month** income.
 
-## Explore Our Additional Services
+**Do I need a re-entry permit when traveling outside Thailand?**
+Yes, if you hold a single-entry visa or a 1-year extension of stay. Leaving without a single or multiple re-entry permit cancels your extension.
 
-At Pro Visa Bangkok, we pride ourselves on offering a comprehensive range of services to enhance your experience in Thailand. In addition to our visa services, we provide the following:
+## Helpful Tools & Next Steps
 
-**Re-entry Assistance:** Whether you require a single or multiple re-entry permit, our team is here to facilitate the process, ensuring seamless travel arrangements.
-
-**Visa Extensions Support:** Count on us for expert guidance and support in extending your visa, ensuring compliance with Thai immigration regulations.
-
-**Property or Business Rental Services:** Looking for the perfect property or business space? Let us assist you in finding the ideal rental accommodation or workspace.
-
-**Bank Account Opening Guidance:** We offer comprehensive guidance and support in opening a bank account in Thailand, simplifying the process for our clients.
-
-**Health and Travel Insurance Arrangements:** Stay protected during your time in Thailand with our assistance in arranging comprehensive health and travel insurance coverage.
-
-**Thai Driver License Acquisition:** Need to obtain a Thai driver’s license? Our team can guide you through the process, ensuring compliance with local regulations.
-
-**Business Consultation and Assistance:** Whether you’re starting a new venture or expanding an existing business, our expert consultants provide valuable insights and assistance.
+- Verify whether your deposit or income qualifies with our [Visa Funds Checker](/visa-funds-checker/)
+- Build your printable paperwork list with our [Document Checklist](/document-checklist/)
+- Track mandatory stay check-ins with our [90-day Report Calculator](/90-day-report-calculator/)
+- [Contact Pro Visa Bangkok](/contact-us/) for a free Marriage Visa document review and Bangkok filing support.
