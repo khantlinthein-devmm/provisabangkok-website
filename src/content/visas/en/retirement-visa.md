@@ -58,7 +58,7 @@ O-X visas are limited to passport holders from specific countries: Japan, Austra
 
 ## Financial Requirements for the O and O-A Visas
 
-Certified bank statement showing a deposit of at least 800,000 Baht or proof of monthly income of 65,000 Baht held in a bank for no less than twelve months (contact us to learn more)
+Certified bank statement showing a deposit of at least 800,000 Baht (held for **2 months before applying**, kept at 800,000 Baht for **3 months after approval**, and not below 400,000 Baht for the rest of the year) or proof of monthly income of at least 65,000 Baht (contact us to learn more).
 
 Letter of guarantee from the Thai bank if submitting bank statement
 
