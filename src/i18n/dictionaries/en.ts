@@ -204,7 +204,7 @@ const en = {
       duration: "5 to 20 years",
       facts: [
         ["Length", "5, 10, 15 or 20 years"],
-        ["From", "฿900,000 (Gold, 5 years)"],
+        ["From", "฿650,000 (Bronze, closes 31 Dec 2026)"],
         ["Approval", "Usually 30 to 90 days"],
         ["Application fee", "฿50,000, included in the membership fee"],
       ],

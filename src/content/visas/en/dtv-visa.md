@@ -1,6 +1,6 @@
 ---
 title: "Destination Thailand Visa (DTV)"
-description: "A 5-year multiple-entry visa for remote workers, digital nomads and soft-power activities such as Muay Thai."
+description: "DTV (Destination Thailand Visa) help in Bangkok: 5-year multiple entry, 180 days per stay, ฿500,000 funds. Apply from your home country with police clearance — we prepare your e-Visa file."
 image: "/images/2149117778.jpg"
 ---
 ## What is the DTV?
@@ -34,7 +34,8 @@ The Destination Thailand Visa (DTV) is a 5-year, multiple-entry visa for remote 
 - Proof of at least ฿500,000 (or the equivalent) in savings
 - Working for a Thai employer is not allowed; you may only work remotely for employers or clients outside Thailand
 - 90-day address reporting still applies during long stays
-- You must apply from outside Thailand, through the Thai e-Visa system
+- **Where you must apply (from 31 August 2026):** You must apply through the Thai embassy/consulate covering your country of nationality or permanent residence, and include proof of permanent residence where required plus a **police clearance certificate**. Applying from a neighbouring country you are only visiting no longer works for most applicants.
+- You must apply from outside Thailand, through the official [Thai e-Visa system (thaievisa.go.th)](https://www.thaievisa.go.th/)
 
 ## Required documents
 
@@ -42,6 +43,8 @@ The Destination Thailand Visa (DTV) is a 5-year, multiple-entry visa for remote 
 - Recent passport-size photo
 - Bank statements showing at least ฿500,000 (or the equivalent), usually covering the last 6 months
 - Proof of your current location, if your embassy asks for it
+- **Police clearance certificate** (required under the updated 31 August 2026 rules)
+- Proof of nationality or permanent residence covering the Thai embassy/consulate where you apply
 
 **For the workcation track**
 
@@ -70,3 +73,21 @@ The Destination Thailand Visa (DTV) is a 5-year, multiple-entry visa for remote 
 - Handle extensions, re-entry permits and 90-day reports once you are in Thailand
 
 Requirements differ between embassies and can change. Contact us for the latest list for your country.
+
+## Frequently Asked Questions (FAQ)
+
+**Can I apply for a DTV inside Thailand?**
+No. Since **31 August 2026**, you must apply from outside Thailand through the Thai embassy or consulate covering your country of nationality or permanent residence, with proof of residence and a police clearance certificate.
+
+**What changed on 31 August 2026?**
+Applicants can no longer rely on applying from a neighbouring country they are only visiting. Applications must be lodged in your country of nationality or permanent residence and include a police clearance certificate.
+
+**How long must the ฿500,000 be in my account?**
+Most Thai embassies require bank statements showing at least ฿500,000 (or equivalent) held over the preceding **3–6 months**, depending on the specific embassy.
+
+## Helpful Tools & Next Steps
+
+- Verify your savings with our [Visa Funds Checker](/visa-funds-checker/)
+- Build your paperwork list with our [Document Checklist](/document-checklist/)
+- Compare alternatives: [Retirement Visa](/retirement-visa/) · [LTR Visa](/long-term-resident-visa/) · [Education Visa](/education-visa/)
+- [Contact Pro Visa Bangkok](/contact-us/) for a free DTV eligibility check.
