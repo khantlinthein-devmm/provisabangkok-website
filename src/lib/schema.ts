@@ -12,7 +12,7 @@ const businessId = `${site.url}/#business`;
 export function businessSchema(lang: Locale, description: string) {
   return {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    "@type": ["ProfessionalService", "LegalService", "LocalBusiness"],
     "@id": businessId,
     name: site.name,
     description,
@@ -21,17 +21,89 @@ export function businessSchema(lang: Locale, description: string) {
     image: abs("/images/hero.webp"),
     telephone: site.phoneIntl,
     email: site.email,
+    priceRange: "฿฿",
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.line1,
-      addressLocality: "Suan Luang, Bangkok",
+      addressLocality: "Suan Luang",
+      addressRegion: "Bangkok",
       postalCode: "10250",
       addressCountry: "TH",
+    },
+    geo: {
+      "@type": "GeoCoordinates",
+      latitude: 13.7088,
+      longitude: 100.6085,
+    },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        opens: "09:00",
+        closes: "17:00",
+      },
+    ],
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      telephone: site.phoneIntl,
+      email: site.email,
+      availableLanguage: ["en", "th", "ru", "zh", "ko"],
     },
     hasMap: site.mapUrl,
     areaServed: { "@type": "Country", name: "Thailand" },
     knowsLanguage: ["en", "th", "ru", "zh", "ko"],
+    knowsAbout: [
+      "Thailand Retirement Visa",
+      "Thailand Privilege Card",
+      "Long-Term Resident (LTR) Visa",
+      "Destination Thailand Visa (DTV)",
+      "Non-Immigrant B Business Visa",
+      "Thailand Work Permit",
+      "Thai Marriage Visa",
+      "Education (ED) Visa",
+      "TM30 Notification",
+      "90-Day Reporting",
+    ],
     sameAs: [site.facebook, site.line, site.whatsapp],
+  };
+}
+
+/** Site-level WebSite entity linking back to the business. */
+export function websiteSchema(lang: Locale) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    name: site.name,
+    url: site.url,
+    inLanguage: lang === "zh" ? "zh-Hans" : lang,
+    publisher: { "@id": businessId },
+  };
+}
+
+/** Individual visa service entity for GEO and rich results. */
+export function visaServiceSchema(
+  lang: Locale,
+  visa: { slug: string; title: string; short: string; image: string },
+) {
+  const url = abs(localePath(lang, `/${visa.slug}/`));
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name: visa.title,
+    serviceType: visa.title,
+    description: visa.short,
+    url,
+    image: abs(visa.image),
+    provider: { "@id": businessId },
+    areaServed: { "@type": "Country", name: "Thailand" },
+    availableChannel: {
+      "@type": "ServiceChannel",
+      serviceUrl: abs(localePath(lang, "/book-consultation/")),
+      servicePhone: site.phoneIntl,
+    },
   };
 }
 

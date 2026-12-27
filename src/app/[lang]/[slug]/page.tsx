@@ -9,7 +9,7 @@ import JsonLd from "@/components/JsonLd";
 import { formatDate, getDictionary, localePath, locales, type Dict, type Locale } from "@/i18n";
 import { getAllPosts, getPost, getVisaContent } from "@/lib/content";
 import { alternates, visaSeoMeta } from "@/lib/seo";
-import { articleSchema, breadcrumbSchema, faqSchema } from "@/lib/schema";
+import { articleSchema, breadcrumbSchema, faqSchema, visaServiceSchema } from "@/lib/schema";
 import { visaFaqs } from "@/lib/faqs";
 import { site } from "@/lib/site";
 import { getVisas, isVisaSlug, visaImages, visaSlugs, type LocalVisa } from "@/lib/visas";
@@ -124,6 +124,7 @@ function VisaPage({
           { name: visa.title, path: `/${visa.slug}/` },
         ])}
       />
+      <JsonLd data={visaServiceSchema(lang, visa)} />
       {faqs.length > 0 && <JsonLd data={faqSchema(faqs)} />}
       <section className="border-b border-line">
         <div className="wrap grid gap-10 py-10 md:py-16 lg:grid-cols-12 lg:items-end">
@@ -141,7 +142,7 @@ function VisaPage({
           </div>
           <GoldFrame className="hidden aspect-[4/5] w-full max-w-sm lg:col-span-4 lg:col-start-9 lg:block lg:justify-self-end">
             <div className="frame-photo absolute inset-0">
-              <Image src={visa.image} alt="" fill priority sizes="(min-width: 1024px) 24rem, 100vw" className="object-cover object-top" />
+              <Image src={visa.image} alt={visa.title} fill priority sizes="(min-width: 1024px) 24rem, 100vw" className="object-cover object-top" />
             </div>
           </GoldFrame>
         </div>

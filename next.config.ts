@@ -19,6 +19,17 @@ const nextConfig: NextConfig = {
       { source: "/ltr-visa", destination: "/long-term-resident-visa/", permanent: true },
     ];
   },
+  async headers() {
+    return [
+      {
+        source: "/((?!_next|api|keystatic).*)",
+        headers: [
+          { key: "Vary", value: "Accept" },
+          { key: "Link", value: '<https://provisabangkok.com/llms.txt>; rel="llms-txt"' },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

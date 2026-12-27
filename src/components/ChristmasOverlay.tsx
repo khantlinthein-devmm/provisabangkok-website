@@ -14,7 +14,19 @@ const FLAKES = Array.from({ length: 28 }, (_, i) => ({
 }));
 
 export default function ChristmasOverlay() {
-  const [open, setOpen] = useState(true);
+  const [active, setActive] = useState(false);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    const now = new Date();
+    const inSeason = now.getMonth() === 11 && now.getDate() >= 20 && now.getDate() <= 26;
+    if (!inSeason) return;
+    const frame = window.requestAnimationFrame(() => {
+      setActive(true);
+      setOpen(true);
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -28,6 +40,8 @@ export default function ChristmasOverlay() {
   function dismiss() {
     setOpen(false);
   }
+
+  if (!active) return null;
 
   return (
     <>
@@ -79,7 +93,6 @@ export default function ChristmasOverlay() {
               alt="Merry Christmas Thailand — Pro Visa Bangkok"
               width={1024}
               height={1024}
-              priority
               className="block h-auto w-full"
             />
           </div>

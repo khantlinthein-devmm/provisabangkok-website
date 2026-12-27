@@ -10,7 +10,7 @@ const root = path.join(process.cwd(), "src", "content");
 
 type FrontMatter = Record<string, string>;
 
-function read(dir: string, slug: string) {
+function readRaw(dir: string, slug: string) {
   const file = path.join(root, dir, `${slug}.md`);
   if (!fs.existsSync(file)) return null;
   // Normalise Windows line endings (git may check files out with CRLF).
@@ -23,7 +23,13 @@ function read(dir: string, slug: string) {
     for (const [key, value] of Object.entries(parsed)) if (value != null) data[key] = String(value);
     body = match[2];
   }
-  return { data, html: marked.parse(body, { async: false }) };
+  return { data, body: body.trim() };
+}
+
+function read(dir: string, slug: string) {
+  const raw = readRaw(dir, slug);
+  if (!raw) return null;
+  return { data: raw.data, html: marked.parse(raw.body, { async: false }) };
 }
 
 export type Post = {
@@ -62,4 +68,21 @@ export function getVisaContent(slug: string, lang: string) {
     return `<h2 id="${id}">${inner}</h2>`;
   });
   return { html: withIds, headings };
+}
+
+/** Raw Markdown body for a visa page (without YAML front-matter), falling back to English. */
+export function getVisaMarkdown(slug: string, lang: string): string {
+  return (readRaw(`visas/${lang}`, slug) ?? readRaw("visas/en", slug))?.body ?? "";
+}
+
+/** Front-matter metadata + raw Markdown body for a blog post. */
+export function getPostMarkdown(slug: string, lang = "en"): { meta: Post; markdown: string } | null {
+  const translated = lang === "th" ? readRaw("posts/th", slug) : null;
+  const doc = translated ?? readRaw("posts", slug);
+  if (!doc) return null;
+  const { title, date, description = "", category = "", image } = doc.data;
+  return {
+    meta: { slug, title, date, description, category, image, lang: translated ? "th" : "en" } as Post,
+    markdown: doc.body,
+  };
 }

@@ -67,11 +67,20 @@ const TRUST_BADGES: Record<Locale, { title: string; subtitle: string; icon: Icon
   ],
 };
 
+const SR_HEADING: Record<Locale, string> = {
+  en: "Why clients trust Pro Visa Bangkok",
+  th: "จุดเด่นของ Pro Visa Bangkok",
+  zh: "为什么选择 Pro Visa Bangkok",
+  ru: "Почему выбирают Pro Visa Bangkok",
+  ko: "Pro Visa Bangkok 핵심 강점",
+};
+
 export default function TrustBar({ lang }: { lang: Locale }) {
   const badges = TRUST_BADGES[lang] || TRUST_BADGES.en;
 
   return (
     <section className="relative z-10 -mt-8 px-4 sm:px-6">
+      <h2 className="sr-only">{SR_HEADING[lang] || SR_HEADING.en}</h2>
       <div className="mx-auto max-w-7xl rounded-2xl border border-line bg-paper/95 p-6 shadow-xl backdrop-blur-md md:p-8">
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-line">
           {badges.map((b, i) => (
@@ -80,9 +89,9 @@ export default function TrustBar({ lang }: { lang: Locale }) {
                 <TrustIcon type={b.icon} />
               </span>
               <div>
-                <h4 className="font-serif text-base font-bold text-ink leading-snug">
+                <h3 className="font-serif text-base font-bold text-ink leading-snug">
                   {b.title}
-                </h4>
+                </h3>
                 <p className="mt-1 text-xs text-muted leading-relaxed">
                   {b.subtitle}
                 </p>

@@ -15,7 +15,7 @@ import MobileActionBar from "@/components/MobileActionBar";
 import { site } from "@/lib/site";
 import { getDictionary, isLocale, localeInfo, locales, type Locale } from "@/i18n";
 import { alternates } from "@/lib/seo";
-import { businessSchema } from "@/lib/schema";
+import { businessSchema, websiteSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import Analytics from "@/components/Analytics";
 import ChristmasOverlay from "@/components/ChristmasOverlay";
@@ -66,6 +66,23 @@ export async function generateMetadata(props: LayoutProps<"/[lang]">): Promise<M
       description: dict.meta.description,
       images: ["/images/hero.webp"],
     },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    verification: {
+      google: process.env.GOOGLE_SITE_VERIFICATION,
+      other: process.env.BING_SITE_VERIFICATION
+        ? { "msvalidate.01": process.env.BING_SITE_VERIFICATION }
+        : undefined,
+    },
     alternates: alternates(isLocale(lang) ? lang : "en", "/"),
   };
 }
@@ -82,6 +99,7 @@ export default async function RootLayout(props: LayoutProps<"/[lang]">) {
     >
       <body className="flex min-h-full flex-col pb-[calc(3.5rem+env(safe-area-inset-bottom))] font-sans md:pb-0">
         <Analytics />
+        <JsonLd data={websiteSchema(lang)} />
         <JsonLd data={businessSchema(lang, dict.meta.description)} />
         <Header lang={lang} nav={dict.nav} />
         <main className="flex-1">{props.children}</main>
