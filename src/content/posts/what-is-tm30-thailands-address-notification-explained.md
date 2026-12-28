@@ -1,7 +1,7 @@
 ---
-title: "TM30 Thailand: What It Is & How to File Online"
-date: "2026-10-19"
-description: "Find out who must file a TM30 in Thailand, when to notify Immigration, which documents to prepare, and how the responsible host can file online."
+title: "TM30 Thailand (TM 30): 24-Hour Rule, Online Filing & Receipt Guide"
+date: "2026-12-28"
+description: "Complete TM30 (TM 30) Thailand guide: who must file within 24 hours, landlord vs tenant duties, required documents, online portal steps, and why you need the receipt for visa extensions."
 category: "Thailand Immigration"
 image: "/images/blog/90-day-visa-thailand-your-complete-guide-to-long-term-stay/image.jpg"
 ---
@@ -46,6 +46,14 @@ The notice is due within 24 hours from when the foreign national takes up reside
 
 TM30 is a residence notification made by the accommodation's responsible person. A 90-day report is a separate report made by a foreign national who stays in Thailand for more than 90 consecutive days. Use our [90-day report calculator](/90-day-report-calculator/) to check a reporting date.
 
+## Frequently Asked Questions (TM30 Thailand)
+
+**Do I need a TM30 receipt to extend my Thai visa or file a 90-day report?**
+Many local immigration offices request the TM30 confirmation receipt when processing 1-year extensions (such as a [Thailand Retirement Visa](/retirement-visa/) or Marriage Visa) and sometimes for 90-day address reporting. Always keep a printed copy or screenshot.
+
+**Who pays the fine if TM30 is filed late?**
+Under Section 38 of the Immigration Act, the legal duty rests on the house-master, owner, landlord, or hotel manager accommodating the foreign national.
+
 ## Need help with a TM30?
 
-If you are unsure who should file or what your local office requires, [contact Pro Visa Bangkok](/contact-us/) for guidance. Confirm the latest checklist with the Immigration Bureau or the office responsible for the property before submitting an application.
+If you are unsure who should file or what your local office requires, [contact Pro Visa Bangkok](/contact-us/) for guidance, or check your next reporting deadline with our free [90-day report calculator](/90-day-report-calculator/). Confirm the latest checklist with the Immigration Bureau or the office responsible for the property before submitting an application.

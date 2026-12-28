@@ -62,6 +62,13 @@ const VISA_SEO_OVERRIDES: Partial<Record<Locale, Record<string, { title: string;
         "Thailand SMART Visa support in Bangkok for S-curve talent (T), investors (I), executives (E), startups (S), and dependents (O). Work without a separate work permit.",
     },
   },
+  ru: {
+    "retirement-visa": {
+      title: "Пенсионная виза в Таиланд (Non-O, O-A, O-X) — Условия и помощь в Бангкоке",
+      description:
+        "Оформление и продление пенсионной визы в Таиланд для заявителей 50+: депозит 800 000 бат или доход 65 000 бат/мес. Сравнение Non-O, O-A и O-X, бесплатная консультация.",
+    },
+  },
   th: {
     "education-visa": {
       title: "ED Visa Thailand | วีซ่าการศึกษาในกรุงเทพฯ",

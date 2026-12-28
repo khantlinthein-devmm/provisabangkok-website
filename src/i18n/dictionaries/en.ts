@@ -3,7 +3,7 @@ const en = {
   meta: {
     title: "Visa Agent in Bangkok | Pro Visa Bangkok",
     description:
-      "Need a visa agent in Bangkok? Get clear guidance on Thai retirement, business, marriage, DTV, ED and work visas. Book a free consultation with Pro Visa Bangkok.",
+      "Trusted visa agent & visa service in Bangkok for retirement (Non-O), DTV, business (Non-B), marriage & ED visas. Registered Thailand Privilege agent — free consultation, 15-min reply.",
   },
   nav: {
     visas: "Visa Services",
