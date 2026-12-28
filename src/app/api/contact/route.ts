@@ -48,29 +48,79 @@ export async function POST(request: Request) {
   }
   const kind = (typeof body.kind === "string" && body.kind in SUBJECTS ? body.kind : "contact") as keyof typeof SUBJECTS;
 
-  // 1. Direct forward to ProVisa CRM v2 (Guaranteed lead capture into PostgreSQL)
-  const crmUrl = process.env.CRM_API_URL || process.env.NEXT_PUBLIC_CRM_URL || "https://crm.provisabangkok.com";
+  // 1. Direct forward to ProVisa CRM v2 (Guaranteed lead/booking capture into PostgreSQL)
+  const crmUrl = (
+    process.env.CRM_API_URL ||
+    process.env.NEXT_PUBLIC_CRM_URL ||
+    "https://crm.provisabangkok.com"
+  ).replace(/\/+$/, "");
+
+  const rawBookingAt = typeof body.bookingAt === "string" ? body.bookingAt.trim() : "";
+  const parsedBookingAt = rawBookingAt ? new Date(rawBookingAt) : null;
+  const validBookingAt =
+    parsedBookingAt && !Number.isNaN(parsedBookingAt.getTime())
+      ? parsedBookingAt.toISOString()
+      : new Date(Date.now() + 24 * 3600 * 1000).toISOString();
+
+  const meetingMode =
+    body.meetingMode === "office" || body.meetingMode === "online"
+      ? body.meetingMode
+      : data.message.toLowerCase().includes("online")
+        ? "online"
+        : "office";
+
+  const rawNotes = typeof body.notes === "string" ? body.notes.trim().slice(0, 1500) : "";
+
+  let crmOk = false;
+  let bookingId: number | undefined;
+  let leadCode: string | undefined;
+
   try {
     const bookingPayload = {
       contactName: data.name,
       phone: data.phone || data.email,
       email: data.email || null,
       visaInterest: data.visa || (kind === "finder" ? "Visa Finder Enquiry" : "General Consultation"),
-      meetingMode: data.message.toLowerCase().includes("online") ? "online" : "office",
-      bookingAt: new Date(Date.now() + 24 * 3600 * 1000).toISOString(),
-      notes: `[Form: ${kind.toUpperCase()}]\n${data.nationality ? `Nationality: ${data.nationality}\n` : ''}${data.message}`.trim(),
+      meetingMode,
+      bookingAt: validBookingAt,
+      notes: `[Form: ${kind.toUpperCase()}]\n${data.nationality ? `Nationality: ${data.nationality}\n` : ""}${rawNotes || data.message}`.trim().slice(0, 2000),
     };
 
-    fetch(`${crmUrl}/api/public/bookings`, {
+    const crmRes = await fetch(`${crmUrl}/api/public/bookings`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(bookingPayload),
-    }).catch((err) => console.warn("CRM forward error:", err?.message || err));
+      signal: AbortSignal.timeout(8000),
+    });
+
+    if (crmRes.status === 409) {
+      const errBody = await crmRes.json().catch(() => null);
+      return Response.json(
+        {
+          ok: false,
+          error:
+            typeof errBody?.message === "string"
+              ? errBody.message
+              : "This slot is already fully booked. Please select another time.",
+        },
+        { status: 409 },
+      );
+    }
+
+    if (crmRes.ok) {
+      crmOk = true;
+      const crmData = await crmRes.json().catch(() => null);
+      bookingId = crmData?.booking?.id;
+      leadCode = crmData?.lead?.leadCode;
+    } else {
+      console.warn("CRM forward HTTP error:", crmRes.status);
+    }
   } catch (err) {
-    console.warn("CRM forward failed:", err);
+    console.warn("CRM forward failed:", err instanceof Error ? err.message : err);
   }
 
   // 2. Email backup via SMTP (if configured)
+  let emailOk = false;
   const { SMTP_USER, SMTP_PASS } = process.env;
   if (SMTP_USER && SMTP_PASS) {
     const port = Number(process.env.SMTP_PORT ?? 465);
@@ -89,14 +139,21 @@ export async function POST(request: Request) {
         subject: SUBJECTS[kind](data),
         text: [
           ...LABELS.filter(([key]) => data[key]).map(([key, label]) => `${label}: ${data[key]}`),
+          ...(rawBookingAt ? [`Requested slot: ${rawBookingAt}`, `Meeting mode: ${meetingMode}`] : []),
+          ...(leadCode ? [`CRM Lead: ${leadCode}`] : []),
           "",
           data.message,
         ].join("\n"),
       });
+      emailOk = true;
     } catch (err) {
       console.warn("Contact form email delivery warning:", err);
     }
   }
 
-  return Response.json({ ok: true });
+  if (!crmOk && !emailOk) {
+    return Response.json({ ok: false, error: "Could not deliver booking right now." }, { status: 502 });
+  }
+
+  return Response.json({ ok: true, bookingId, leadCode });
 }

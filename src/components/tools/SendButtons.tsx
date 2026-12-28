@@ -6,6 +6,12 @@ import { site } from "@/lib/site";
 import { trackEvent } from "../Analytics";
 
 type Sender = { name: string; contact: string };
+type BookingDetails = {
+  bookingAt: string;
+  meetingMode: "office" | "online";
+  visaInterest: string;
+  notes?: string;
+};
 
 /**
  * WhatsApp and email buttons that send a pre-written message to the office.
@@ -19,6 +25,7 @@ export default function SendButtons({
   emailLabel,
   labels,
   sender,
+  bookingDetails,
   disabled = false,
 }: {
   message: string;
@@ -27,9 +34,11 @@ export default function SendButtons({
   emailLabel: string;
   labels: Dict["tools"]["email"];
   sender?: Sender;
+  bookingDetails?: BookingDetails;
   disabled?: boolean;
 }) {
   const [status, setStatus] = useState<"idle" | "asking" | "sending" | "sent" | "error">("idle");
+  const [errorMsg, setErrorMsg] = useState("");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
 
@@ -39,6 +48,7 @@ export default function SendButtons({
   async function send(from: Sender) {
     const contact = from.contact.trim();
     setStatus("sending");
+    setErrorMsg("");
     try {
       const res = await fetch("/api/contact/", {
         method: "POST",
@@ -47,10 +57,15 @@ export default function SendButtons({
           kind,
           name: from.name,
           ...(contact.includes("@") ? { email: contact } : { phone: contact }),
+          ...(bookingDetails ? { visa: bookingDetails.visaInterest, bookingAt: bookingDetails.bookingAt, meetingMode: bookingDetails.meetingMode, notes: bookingDetails.notes } : {}),
           message,
         }),
       });
-      if (!res.ok) throw new Error(String(res.status));
+      if (!res.ok) {
+        const body = await res.json().catch(() => null);
+        if (typeof body?.error === "string" && body.error) setErrorMsg(body.error);
+        throw new Error(String(res.status));
+      }
       setStatus("sent");
     } catch {
       setStatus("error");
@@ -124,7 +139,7 @@ export default function SendButtons({
         {status === "error" && (
           <div className="rounded-lg border border-amber-400/40 bg-amber-500/10 p-3 mt-2">
             <p className="text-amber-700 font-medium mb-2">
-              {labels.error} You can send your booking directly via WhatsApp:
+              {errorMsg || labels.error} You can send your booking directly via WhatsApp:
             </p>
             <a
               href={wa}

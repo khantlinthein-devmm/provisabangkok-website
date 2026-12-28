@@ -42,8 +42,47 @@ export default function Booking({
   const [name, setName] = useState("");
   const [contact, setContact] = useState("");
   const [notes, setNotes] = useState("");
+  const [slotMap, setSlotMap] = useState<Record<string, boolean> | null>(null);
+  const [loadingSlots, setLoadingSlots] = useState(false);
+
+  const selectedDateStr = useMemo(() => {
+    if (day === null || !days[day]) return "";
+    const d = days[day];
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const dt = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${dt}`;
+  }, [day, days]);
+
+  async function selectDay(index: number) {
+    setDay(index);
+    setTime(null);
+    const d = days[index];
+    if (!d) return;
+    const dateStr = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    setLoadingSlots(true);
+    try {
+      const res = await fetch(`/api/booking/slots/?date=${encodeURIComponent(dateStr)}`);
+      if (!res.ok) throw new Error(String(res.status));
+      const data = await res.json();
+      if (data?.ok && Array.isArray(data.slots)) {
+        const map: Record<string, boolean> = {};
+        for (const s of data.slots) {
+          if (typeof s?.time === "string") map[s.time] = Boolean(s.available);
+        }
+        setSlotMap(map);
+      } else {
+        setSlotMap(null);
+      }
+    } catch {
+      setSlotMap(null);
+    } finally {
+      setLoadingSlots(false);
+    }
+  }
 
   const ready = day !== null && time && name.trim() && contact.trim();
+  const bookingAt = selectedDateStr && time ? `${selectedDateStr}T${time}:00+07:00` : undefined;
   const when = day !== null ? `${fmtLong.format(days[day])}, ${time ?? ""}` : "";
   const message = [
     b.message,
@@ -68,7 +107,7 @@ export default function Booking({
           <p className="label text-accent">1 · {b.step1}</p>
           <div className="mt-4 grid min-h-48 grid-cols-4 gap-2 sm:grid-cols-6">
             {days.map((d, i) => (
-              <button key={d.toISOString()} type="button" onClick={() => setDay(i)} className={`${chip(day === i)} flex flex-col items-center py-3`}>
+              <button key={d.toISOString()} type="button" onClick={() => selectDay(i)} className={`${chip(day === i)} flex flex-col items-center py-3`}>
                 <span className="text-xs text-muted">{b.weekdaysShort[d.getDay()]}</span>
                 <span className="font-serif text-2xl lining-nums">{fmtDay.format(d)}</span>
                 <span className="text-xs text-muted">{fmtMonth.format(d)}</span>
@@ -80,11 +119,20 @@ export default function Booking({
         <section>
           <p className="label text-accent">2 · {b.step2}</p>
           <div className="mt-4 flex flex-wrap gap-2">
-            {booking.times.map((tm) => (
-              <button key={tm} type="button" onClick={() => setTime(tm)} className={`${chip(time === tm)} tabular-nums`}>
-                {tm}
-              </button>
-            ))}
+            {booking.times.map((tm) => {
+              const unavailable = slotMap !== null && slotMap[tm] === false;
+              return (
+                <button
+                  key={tm}
+                  type="button"
+                  disabled={loadingSlots || unavailable}
+                  onClick={() => setTime(tm)}
+                  className={`${chip(time === tm)} tabular-nums ${unavailable ? "cursor-not-allowed line-through opacity-40" : ""} ${loadingSlots ? "opacity-60" : ""}`}
+                >
+                  {tm}
+                </button>
+              );
+            })}
           </div>
         </section>
 
@@ -149,6 +197,16 @@ export default function Booking({
               emailLabel={t.sendEmail}
               labels={t.email}
               sender={{ name, contact }}
+              bookingDetails={
+                bookingAt
+                  ? {
+                      bookingAt,
+                      meetingMode: mode === "office" ? "office" : "online",
+                      visaInterest: topic,
+                      notes: [b.modes[mode], notes.trim()].filter(Boolean).join(" — "),
+                    }
+                  : undefined
+              }
               disabled={!ready}
             />
           </div>
