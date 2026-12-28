@@ -18,7 +18,6 @@ import { alternates } from "@/lib/seo";
 import { businessSchema } from "@/lib/schema";
 import JsonLd from "@/components/JsonLd";
 import Analytics from "@/components/Analytics";
-import ChristmasOverlay from "@/components/ChristmasOverlay";
 
 const display = Cormorant_Garamond({
   variable: "--font-display",
@@ -88,7 +87,6 @@ export default async function RootLayout(props: LayoutProps<"/[lang]">) {
         <Footer lang={lang} dict={dict} />
         <ChatButtons />
         <MobileActionBar lang={lang} bar={dict.bar} label={dict.nav.contact} />
-        <ChristmasOverlay />
       </body>
     </html>
   );
