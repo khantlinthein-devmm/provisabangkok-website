@@ -92,7 +92,7 @@ Dependent eligibility depends on the relationship and documents. Please send pro
 
 If you plan to travel, tell us before leaving Thailand so renewal and re-entry options can be checked. Leaving Thailand without the correct re-entry permit can affect your permission to stay.
 
-## 7 Best Cities in Thailand for Retirement Visa Holders (2026)
+## 7 Best Cities in Thailand for Retirement Visa Holders (2027)
 
 Still deciding where to base yourself in Thailand? Here is how the top 7 retirement destinations compare for healthcare, lifestyle, and local readiness:
 
@@ -106,7 +106,7 @@ Still deciding where to base yourself in Thailand? Here is how the top 7 retirem
 | **6** | **Koh Samui** | Relaxed tropical island pace & tight-knit European expat community | On-island airport & private hospitals for general care | Complex cases transfer to Surat Thani or Bangkok |
 | **7** | **Isan (Udon / Khon Kaen / Korat)** | Lowest living cost in Thailand & spacious homes | Major regional hospitals; popular for retirees with a Thai spouse | Fewer English-language services outside city hubs |
 
-For the full city-by-city breakdown, read our [7 Best Cities in Thailand for Retirees (2026 Guide)](/best-cities-in-thailand-for-retirees/). If you live upcountry with a Thai spouse, you can also compare the 800,000 THB Retirement requirement against the 400,000 THB [Thai Marriage Visa](/marriage-visa/).
+For the full city-by-city breakdown, read our [7 Best Cities in Thailand for Retirees (2027 Guide)](/best-cities-in-thailand-for-retirees/). If you live upcountry with a Thai spouse, you can also compare the 800,000 THB Retirement requirement against the 400,000 THB [Thai Marriage Visa](/marriage-visa/).
 
 ## Frequently Asked Questions (FAQ)
 

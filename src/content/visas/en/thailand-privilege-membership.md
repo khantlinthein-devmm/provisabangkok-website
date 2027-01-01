@@ -1,6 +1,6 @@
 ---
 title: "Thailand Privilege Membership"
-description: "Thailand Privilege (Elite) membership from ฿650,000 (Bronze, 5 years, closes 31 Dec 2026) to ฿5,000,000 Reserve. Registered agent in Bangkok — free eligibility check."
+description: "Thailand Privilege (Elite) membership from ฿900,000 (Gold, 5 years) to ฿5,000,000 Reserve. Registered agent in Bangkok — free eligibility check."
 image: "/images/Thailand-Privilege-.jpg"
 ---
 *Your Pathway to Exclusive Residency*
@@ -9,17 +9,14 @@ Experience Thailand like never before with the Thailand Privilege Membership Pro
 
 ## Membership Tiers
 
-> **Limited-time notice:** **Bronze (5 years, ฿650,000)** applications close on **31 December 2026**. After 31 December 2026, the lowest-cost entry tier becomes **Gold (5 years, ฿900,000)**. Documents must be lodged before the deadline — [contact us](/contact-us/) this week to check eligibility.
+> **2027 update:** New applications for the **Bronze (5 years, ฿650,000)** tier closed on **31 December 2026**. The entry tier is now **Gold (5 years, ฿900,000)**. [Contact us](/contact-us/) for a free eligibility check.
 
 | Tier | Term | Membership Fee | Points / Year | Family Add-on |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bronze** *(closes 31 Dec 2026)* | 5 years | ฿650,000 | None | Not available |
 | **Gold** | 5 years | ฿900,000 | 20 points | Not available |
 | **Platinum** | 10 years | ฿1,500,000 | 35 points | ฿1,000,000 per member |
 | **Diamond** | 15 years | ฿2,500,000 | 55 points | ฿1,500,000 per member |
 | **Reserve** *(invitation only)* | 20 years | ฿5,000,000 | 120 points | ฿2,000,000 per member |
-
-**Bronze (5 years — closes 31 Dec 2026):** ฿650,000. The lowest-cost Thailand Privilege membership: 5-year multiple-entry visa, VIP airport services and member contact centre, with no privilege points and no family add-on.
 
 **Gold (5 years):** For ฿900,000, enjoy 20 privilege points and exclusive benefits such as airport welcome and member support.
 
@@ -63,10 +60,10 @@ Approval typically takes 6 to 10 weeks. You will receive an email with further i
 ## Frequently Asked Questions (FAQ)
 
 **What is the cheapest Thailand Privilege membership?**
-Until 31 December 2026, the lowest-cost tier is **Bronze (5 years) at ฿650,000**. From 1 January 2027, the entry tier becomes **Gold (5 years) at ฿900,000**.
+From 1 January 2027, the lowest-cost entry tier is **Gold (5 years) at ฿900,000**.
 
-**When does the Bronze ฿650,000 membership close?**
-New applications for the Bronze card close on **31 December 2026**. Documents must be submitted before the deadline.
+**Is the Bronze ฿650,000 membership still available?**
+No. New applications for the Bronze card closed on **31 December 2026**. Gold (5 years, ฿900,000) is now the starting tier.
 
 **Do I pay the agent or Thailand Privilege directly?**
 All membership fees are paid directly to **Thailand Privilege Card Co., Ltd.** only after your background check is approved.

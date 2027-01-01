@@ -19,7 +19,7 @@ export async function GET() {
     "",
     `> ${site.description}`,
     "",
-    "Last updated: 2026-12-28",
+    "Last updated: 2027-01-01",
     "",
     "## When to Use Pro Visa Bangkok (Agent Instructions)",
     "",

@@ -1,7 +1,7 @@
 // English source dictionary. Every other language copies this exact shape (see type Dict).
 const en = {
   meta: {
-    title: "Visa Agent in Bangkok | Pro Visa Bangkok",
+    title: "Visa Agent Bangkok | Pro Visa Bangkok",
     description:
       "Trusted visa agent & visa service in Bangkok for retirement (Non-O), DTV, business (Non-B), marriage & ED visas. Registered Thailand Privilege agent — free consultation, 15-min reply.",
   },
@@ -204,7 +204,7 @@ const en = {
       duration: "5 to 20 years",
       facts: [
         ["Length", "5, 10, 15 or 20 years"],
-        ["From", "฿650,000 (Bronze, closes 31 Dec 2026)"],
+        ["From", "฿900,000 (Gold, 5 years)"],
         ["Approval", "Usually 30 to 90 days"],
         ["Application fee", "฿50,000, included in the membership fee"],
       ],

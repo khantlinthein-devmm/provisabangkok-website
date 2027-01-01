@@ -22,12 +22,12 @@ const VISA_SEO_OVERRIDES: Partial<Record<Locale, Record<string, { title: string;
         "DTV (Destination Thailand Visa) help in Bangkok: 5-year multiple entry, 180 days per stay, ฿500,000 funds. Apply from your home country with police clearance — we prepare your e-Visa file.",
     },
     "thailand-privilege-membership": {
-      title: "Thailand Privilege (Elite) Visa — Bronze ฿650,000 Until 31 Dec 2026",
+      title: "Thailand Privilege (Elite) Visa — From ฿900,000 (Gold, 5 Years)",
       description:
-        "Thailand Privilege membership from ฿650,000 (Bronze, 5 years, closes 31 Dec 2026) to ฿5,000,000 Reserve. Registered agent in Bangkok — free eligibility check.",
+        "Thailand Privilege membership from ฿900,000 (Gold, 5 years) to ฿5,000,000 Reserve. Registered agent in Bangkok — free eligibility check.",
     },
     "retirement-visa": {
-      title: "Thailand Retirement Visa (Non-O, O-A, O-X) in Bangkok — Requirements & 2026 Guide",
+      title: "Thailand Retirement Visa (Non-O, O-A, O-X) in Bangkok — Requirements & 2027 Guide",
       description:
         "Thailand retirement visa help in Bangkok: Non-O, O-A & O-X, ฿800,000 deposit or ฿65,000/month income, age 50+. First-time and renewal support with 7 top retirement cities.",
     },
@@ -81,9 +81,9 @@ const VISA_SEO_OVERRIDES: Partial<Record<Locale, Record<string, { title: string;
         "รับทำและต่อวีซ่าเกษียณอายุในไทย Non-O, O-A และ O-X อายุ 50 ปีขึ้นไป เงินฝาก 800,000 บาท หรือรายได้ 65,000 บาท/เดือน ปรึกษาฟรีในกรุงเทพฯ",
     },
     "thailand-privilege-membership": {
-      title: "Thailand Privilege (Elite Visa) — Bronze 650,000 บาท ถึง 31 ธ.ค. 2026",
+      title: "Thailand Privilege (Elite Visa) — เริ่มต้น Gold 900,000 บาท (5 ปี)",
       description:
-        "ตัวแทนจดทะเบียนบัตร Thailand Privilege (Elite Visa) ในกรุงเทพฯ แพ็กเกจ 5–20 ปี Bronze 650,000 บาท (ปิดรับ 31 ธ.ค. 2026) ถึง Reserve 5 ล้านบาท ปรึกษาฟรี",
+        "ตัวแทนจดทะเบียนบัตร Thailand Privilege (Elite Visa) ในกรุงเทพฯ แพ็กเกจ 5–20 ปี Gold 900,000 บาท ถึง Reserve 5 ล้านบาท ปรึกษาฟรี",
     },
     "long-term-resident-visa": {
       title: "วีซ่า LTR ไทย (10 ปี) — BOI เกณฑ์รายได้ ค่าธรรมเนียม 50,000 บาท",
@@ -91,9 +91,9 @@ const VISA_SEO_OVERRIDES: Partial<Record<Locale, Record<string, { title: string;
         "คู่มือและบริการยื่นวีซ่า LTR Thailand 10 ปี ครบทั้ง 4 กลุ่ม BOI ค่าธรรมเนียมรัฐ 50,000 บาท รายงานตัวปีละครั้ง ประเมินคุณสมบัติฟรีในกรุงเทพฯ",
     },
     "dtv-visa": {
-      title: "รับทำ DTV Visa Thailand 5 ปี — ทุนทรัพย์ 500,000 บาท อัปเดต 2026",
+      title: "รับทำ DTV Visa Thailand 5 ปี — ทุนทรัพย์ 500,000 บาท อัปเดต 2027",
       description:
-        "บริการเตรียมเอกสาร DTV Visa (Destination Thailand Visa) 5 ปี อยู่ได้ครั้งละ 180 วัน ทุนทรัพย์ 500,000 บาท อัปเดตเกณฑ์ยื่น e-Visa และใบรับรองความประพฤติปี 2026",
+        "บริการเตรียมเอกสาร DTV Visa (Destination Thailand Visa) 5 ปี อยู่ได้ครั้งละ 180 วัน ทุนทรัพย์ 500,000 บาท อัปเดตเกณฑ์ยื่น e-Visa และใบรับรองความประพฤติปี 2027",
     },
     "business-visa": {
       title: "วีซ่าธุรกิจ Non-B และ Work Permit กรุงเทพฯ — ครบทุกขั้นตอน WP3",
